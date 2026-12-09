@@ -1,3 +1,5 @@
+> Diese Herkunftsangaben bleiben erhalten. Die öffentlich bereitgestellten Gartenwege-Pakete 1.0.0.0 entsprechen unverändert der bisherigen privaten Spielerausgabe. Die [Entwicklungsbilder](ENTWICKLUNG.md) sind Aufnahmen des eigenen Spiels aus isolierten Tests; sie enthalten keine privaten Desktop-Inhalte. Die Angaben zu alten Preview-Testtönen unten sind historisch.
+
 # Quellen und Nutzungsrechte
 
 ## Musik
@@ -20,9 +22,9 @@ Die [OpenAI-Nutzungsbedingungen](https://openai.com/policies/eu-terms-of-use/) o
 ## Spielcode und Name
 
 Für den Spielcode wird mit diesem Paket keine Open-Source-Lizenz vergeben. Die Musiklizenz gilt ausschließlich für die betreffende Aufnahme. Pac Cat wird als eigenständiges Projekt veröffentlicht; eine Zugehörigkeit zu Herstellern anderer Arcade-Spiele wird nicht behauptet. Eine umfassende rechtliche Prüfung von Namen und Gestaltung wurde nicht durchgeführt.
-
-## Vorläufige Spielgeräusche
-Die vierzehn Testtöne dieser Preview werden vom Pac-Cat-Testtongenerator als kurze Sinussignale im WAV-Format erzeugt. Es wurden dafür keine fremden Tonaufnahmen übernommen. Diese Herkunftsangabe vergibt keine allgemeine Open-Source-Lizenz für Spielcode oder Grafiken.
+
+## Vorläufige Spielgeräusche
+Die vierzehn Testtöne dieser Preview werden vom Pac-Cat-Testtongenerator als kurze Sinussignale im WAV-Format erzeugt. Es wurden dafür keine fremden Tonaufnahmen übernommen. Diese Herkunftsangabe vergibt keine allgemeine Open-Source-Lizenz für Spielcode oder Grafiken.
 Die goldenen Knochen verwenden die bestehende Knochenform mit einer im Spielcode erzeugten Goldfärbung und Glanzmarkierung.
 
 ## Comic-Hundegrafik ab v0.5.0-preview

@@ -1,0 +1,3 @@
+df6f904bc467ed2f6795b99e43dbb3b580798530b8b6fdac59dec3876ca5fe77  Pac-Cat-1-Gartenwege-1.0.0.0-Setup.exe
+2c65b4f37798876124cee2e0fb9b6c85d47f680005813e40fffb2aa3cc376b5f  Pac-Cat-1-Gartenwege-1.0.0.0-USB.zip
+b48fb93f38ea9994128a7f1a399a290d74654efc0e4e961fc887a4f78c42b3cb  Pac-Cat-1-Gartenwege-1.0.0.0-ZIP.zip

@@ -1,36 +1,49 @@
-# Pac Cat
+# Pac Cat – ein Katzenabenteuer für Windows
 
-Pac Cat ist ein Windows-Labyrinthspiel mit Katzenfigur, Hundegeistern, Sammelgegenständen, verschiedenen Spielwelten und einem getrennten Entwicklerbaukasten. Diese Ausgabe ist eine **Testversion**, keine fertige Vollversion. Viele Levelplätze verwenden noch vorhandene Labyrinthvorlagen.
+Mit **Speedy und Micky** durch Labyrinthe streifen, Futter sammeln und tierische Herausforderungen meistern: Pac Cat ist ein Kinderspiel, dessen Gestaltung und Tempo besonders Sechs- bis Achtjährige im Blick haben.
 
-## Downloads: v0.5.0-preview
+**Jetzt spielbar: Gartenwege 1.0.0.0 mit zwölf fertigen Leveln, Einleitungsfilmen und Abschlussfilm.** Zum Spielen braucht ihr keinen Baukasten und keine Programmierkenntnisse.
 
-| Ich möchte … | Download | Start |
-|---|---|---|
-| Nur spielen | [Spielerpaket als ZIP](https://github.com/Kochen-und-Katze/pac-cat/releases/download/v0.5.0-preview/Pac-Cat-Windows-v0.5.0-preview.zip) | Entpacken, `Pac-Cat.exe` doppelklicken |
-| Direkt die einzelne Spiel-EXE | [Pac-Cat.exe](https://github.com/Kochen-und-Katze/pac-cat/releases/download/v0.5.0-preview/Pac-Cat.exe) | Doppelklicken |
-| Eigene Levels bauen und testen | [Entwicklerbaukasten als ZIP](https://github.com/Kochen-und-Katze/pac-cat/releases/download/v0.5.0-preview/Pac-Cat-Baukasten-Windows-v0.5.0-preview.zip) | Komplett entpacken, `bin/Pac-Cat-Baukasten.exe` starten |
-| Downloads prüfen | [SHA256SUMS.txt](https://github.com/Kochen-und-Katze/pac-cat/releases/download/v0.5.0-preview/SHA256SUMS.txt) | SHA-256 mit heruntergeladener Datei vergleichen |
+## Herunterladen und losspielen
 
-[Neue Veröffentlichung](https://github.com/Kochen-und-Katze/pac-cat/releases/tag/v0.5.0-preview) · [Bisherige Ausgabe v0.4.0-preview](https://github.com/Kochen-und-Katze/pac-cat/releases/tag/v0.4.0-preview)
+| So möchtet ihr spielen | Download | Danach |
+| --- | --- | --- |
+| Mit Windows-Installation | [Setup herunterladen](https://github.com/Kochen-und-Katze/pac-cat/releases/download/gartenwege-v1.0.0.0/Pac-Cat-1-Gartenwege-1.0.0.0-Setup.exe) | Assistenten ausführen, anschließend **Pac Cat – Gartenwege** starten. |
+| Ohne Installation | [Spiel als ZIP herunterladen](https://github.com/Kochen-und-Katze/pac-cat/releases/download/gartenwege-v1.0.0.0/Pac-Cat-1-Gartenwege-1.0.0.0-ZIP.zip) | Vollständig entpacken und **Pac-Cat.exe** starten. |
+| Vom USB-Stick | [USB-Spielordner als ZIP](https://github.com/Kochen-und-Katze/pac-cat/releases/download/gartenwege-v1.0.0.0/Pac-Cat-1-Gartenwege-1.0.0.0-USB.zip) | Entpackten Ordner vollständig auf den Stick kopieren und dort **Pac-Cat.exe** starten. |
 
-Der Hund ist in der neuen Spielerfassung eingebaut und erscheint standardmäßig in jeder Welt ab Level 3. Kein Zusatzmodul muss installiert werden. Die alte Veröffentlichung erhält dadurch kein Update.
+Alle drei Pakete enthalten dasselbe Spiel. Bitte **alle fünf Dateien zusammenlassen** und nicht direkt im ZIP spielen. Die automatisch von GitHub angebotenen „Source code“-Archive sind keine Spielerdownloads.
 
-## Anleitungen
+[Alle Dateien und Prüfsummen](https://github.com/Kochen-und-Katze/pac-cat/releases/tag/gartenwege-v1.0.0.0) · [Spielanleitung](ANLEITUNG.md) · [Entwicklungsstand und Bilder](ENTWICKLUNG.md)
 
-- [Spielen und Hund ausprobieren](ANLEITUNG.md)
-- [Baukasten, eigene Level und Spielausgabe](BAUKASTEN.md)
-- [Goldene Knochen und Hundestrategie](GOLDENE-KNOCHEN.md)
-- [Comic-Hundegrafik und Bewegungsdarstellung](HUND-GRAFIK.md)
-- [Geräusche auswählen und zuordnen](AUDIO.md)
-- [Änderungen und Prüfumfang](AENDERUNGEN.md)
-- [Quellen und Nutzungsrechte](QUELLEN.md)
+## Was in Gartenwege enthalten ist
 
-Windows mit .NET Framework 4.5 oder neuer; das Framework ist auf vielen aktuellen Windows-Systemen bereits vorhanden. Kein GitHub-Konto und keine Programmierkenntnisse nötig. Die EXEs sind nicht digital signiert; Windows kann beim Start eine Warnung anzeigen.
+- Zwölf ausgearbeitete Labyrinthe mit aufeinander aufbauenden Aufgaben.
+- Einleitungsfilme und ein gemeinsamer Abschlussfilm.
+- Sammelgegenstände, Katzenkinder und die bereits entwickelten Tierbegegnungen – passend zum jeweiligen Level.
+- Draufsicht, Verfolgerperspektive und Katzenaugenansicht; **C** wechselt die Kamera.
+- Spielgeräusche, persönliche Spielstände und Fortsetzen eines Abenteuers.
 
-Der Baukasten enthält die bestehenden Werkzeuge und den integrierten Hund. Ein allgemeiner Import beliebiger Gegnermodule und automatische Updates gehören nicht zu dieser Ausgabe. Dieses Repository enthält fertige Downloads und Dokumentation; der vollständige Spielquellcode wird mit dieser Veröffentlichung nicht bereitgestellt.
+## Voraussetzungen und Spielstände
 
-Neu in v0.5.0-preview: Der Hund erhält die freigestellte Comic-Darstellung des bereitgestellten Entwurfs und eine daraus abgeleitete liegende PLATZ-Pose. Blickrichtung und leichte Körperbewegung unterstützen seine Bewegung. Die Regeln aus v0.4.0-preview bleiben erhalten.
+**Windows 10 oder 11 mit .NET Framework 4.8 beziehungsweise 4.8.1.** Das Setup prüft diese Voraussetzung. Eine zusätzliche Entwicklungsumgebung ist nicht nötig; nach dem Download kann das Spiel offline laufen.
 
-Ab Level 4 lassen goldene Knochen den Hund PLATZ machen; P schützt vor Bissen, ohne den Hund zu besiegen. Level 3 bleibt beim bisherigen P-Hundesieg. Die gemeinsame Audioverwaltung enthält weiterhin vierzehn vorläufige Testtöne; eigene Klänge können zugeordnet und in Spieler-EXEs exportiert werden.
+Spiel und Setup sind noch nicht digital signiert. Windows kann deshalb einen unbekannten Herausgeber anzeigen. Die [SHA-256-Prüfsummen](https://github.com/Kochen-und-Katze/pac-cat/releases/download/gartenwege-v1.0.0.0/SHA256SUMS.txt) erlauben den Vergleich mit den bereitgestellten Dateien.
 
-Die bisherigen Ausgaben [v0.4.0-preview](https://github.com/Kochen-und-Katze/pac-cat/releases/tag/v0.4.0-preview), [v0.3.0-preview](https://github.com/Kochen-und-Katze/pac-cat/releases/tag/v0.3.0-preview), [v0.2.0-preview](https://github.com/Kochen-und-Katze/pac-cat/releases/tag/v0.2.0-preview) und [v0.1.0-preview](https://github.com/Kochen-und-Katze/pac-cat/releases/tag/v0.1.0-preview) bleiben unverändert verfügbar. Bereits heruntergeladene Spielausgaben erhalten kein automatisches Update.
+Spielstände liegen im Windows-Benutzerprofil, getrennt von den Programmdateien. Installation und portable Ausgabe teilen auf demselben PC unter demselben Benutzer ihren Spielerfortschritt. Ein USB-Stick nimmt die Spielstände **nicht automatisch** mit. Sicherung und Updates sind in der [Anleitung](ANLEITUNG.md) erklärt.
+
+Die Pakete wurden auf Inhalt und Installation geprüft; Installation und Spielstart wurden auf dem Entwicklungs-PC erprobt. **Der Praxistest auf einem unabhängigen zweiten Windows-PC steht noch aus.** Es gibt keine Garantie für jede Hardwarekonfiguration.
+
+## Was als Nächstes entsteht
+
+Die lokale Testversion ist bereits weiter: Ein Sommergarten ergänzt Gartenwege, eine Eisbahn ergänzt Winterzauber. Außerdem entstehen weitere Winteraufgaben, individuelle Labyrinthe, Fußtunnel und gemeinsame Tierfunktionen.
+
+**Diese Erweiterungen sind nicht in Gartenwege 1.0.0.0 enthalten.** Winterzauber, Zauberwald, Sonnenküste und Herbstlichter sind noch keine veröffentlichten fertigen Spielwelten. Bilder und die genaue Abgrenzung stehen unter [Entwicklung](ENTWICKLUNG.md).
+
+## Über dieses Projekt
+
+Dieses öffentliche Repository ist die Anlaufstelle für Spieler: Downloads, Anleitungen, Bilder und Entwicklungsnachrichten. Der vollständige Quellcode wird separat privat gepflegt. Es wird hier keine Open-Source-Lizenz für Spielcode oder Grafiken vergeben; siehe [Quellen und Nutzungsrechte](QUELLEN.md).
+
+[Änderungen](AENDERUNGEN.md) · [Frage oder Fehler melden](https://github.com/Kochen-und-Katze/pac-cat/issues/new) · [Ältere Vorschauversionen](https://github.com/Kochen-und-Katze/pac-cat/releases)
+
+Bei einer Fehlermeldung helfen Paketversion, Windows-Version, Level, Kamera und kurze Schritte zum Nachstellen. Bitte keine persönlichen Spielstände oder privaten Desktop-Inhalte ungeprüft öffentlich anhängen. Die alten Baukasten- und Preview-Downloads bleiben als historische Fassungen erhalten; sie sind nicht die aktuelle Gartenwege-Spielerausgabe.

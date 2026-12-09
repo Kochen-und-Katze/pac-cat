@@ -1,3 +1,5 @@
+> **Historische Dokumentation zur Vorschau v0.5.0 und älter.** Für Gartenwege 1.0.0.0 bitte die [aktuelle Spielanleitung](ANLEITUNG.md) verwenden. Der hier beschriebene Baukasten ist kein Bestandteil der aktuellen Spielerausgabe.
+
 # Goldene Knochen und Hundestrategie ab Level 4
 
 In jeder Welt werden ab Level 4 standardmäßig **fünf vorhandene braune Knochen durch goldene Knochen ersetzt**. Die Gesamtzahl bleibt gleich. Die goldenen Knochen werden auf erreichbare Knochenstellen verteilt und sind durch ihre goldene Farbe und einen kleinen Glanz erkennbar.

@@ -1,3 +1,5 @@
+> **Historische Dokumentation zur Vorschau v0.5.0 und älter.** Für Gartenwege 1.0.0.0 bitte die [aktuelle Spielanleitung](ANLEITUNG.md) verwenden. Der hier beschriebene Baukasten ist kein Bestandteil der aktuellen Spielerausgabe.
+
 # Pac Cat Entwicklerbaukasten
 
 ## Start und Datensicherung
@@ -48,8 +50,8 @@ Die vorhandenen Werkzeuge sind weiterhin teilweise Entwicklungswerkzeuge: Weihna
 Das vorhandene Audiowerkzeug verwaltet jetzt gemeinsame Spielereignisse; siehe AUDIO.md. Der Hund wird mit dem vorhandenen eigenständigen Modul und der neuen Goldstrategie betrieben. Weitere Gegner können später denselben Auswahl-, Projekt- und Exportweg verwenden; beliebige externe DLLs lassen sich hier noch nicht als neue Gegner installieren.
 
 Verwende für eigene Audio-/Grafikinhalte nur Inhalte, die du weitergeben darfst. Für Spielcode und Spielgrafiken wird keine allgemeine Open-Source-Lizenz vergeben. Siehe `QUELLEN.md`.
-
-## Gemeinsame Spielgeräusche
-Baukästen → Audio-Baukasten → Spielgeräusche. Ereignis auswählen, Zuordnung anhören oder eigenen Ausschnitt zuordnen. Beim ersten Start werden vierzehn vorläufige Testtöne vorbereitet. Bestehende Levelmusik bleibt getrennt. Details: AUDIO.md.
-## Goldene Knochen ab Level 4
+
+## Gemeinsame Spielgeräusche
+Baukästen → Audio-Baukasten → Spielgeräusche. Ereignis auswählen, Zuordnung anhören oder eigenen Ausschnitt zuordnen. Beim ersten Start werden vierzehn vorläufige Testtöne vorbereitet. Bestehende Levelmusik bleibt getrennt. Details: AUDIO.md.
+## Goldene Knochen ab Level 4
 Im Levelprojekt Goldene Knochen platzieren / verwalten wählen. Vier/fünf automatisch oder sichere Knochenstellen selbst auswählen, ins Projekt übernehmen, speichern und testen. Ab Level 4 bleibt der Hund unter P erhalten; Gold befiehlt PLATZ. Export übernimmt die Knochenauswahl. Details: GOLDENE-KNOCHEN.md.

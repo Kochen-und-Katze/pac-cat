@@ -1,28 +1,50 @@
-# Pac Cat spielen
+# Gartenwege 1.0.0.0 spielen
 
-1. Das Spieler-ZIP herunterladen und vollständig entpacken oder direkt `Pac-Cat.exe` herunterladen.
-2. `Pac-Cat.exe` starten. Dieses Programm öffnet das Spiel ohne Entwicklerwerkzeuge.
-3. Unter Spielwelten beispielsweise **Gartenwege → Level 3** wählen und spielen.
-4. Nach ungefähr acht Sekunden aktiver Spielzeit erscheint der braune Hund. In Level 1 und 2 bleibt er aus; ab Level 3 erscheint er auch in weiteren Leveln und Welten.
+## Starten
 
-Pac Cat wird mit den Pfeiltasten gesteuert; WASD kann in den Optionen aktiviert werden. Sammle die Gegenstände im Labyrinth, nutze den Katzenbaum und beachte das vorhandene Gesundheits- und Lebenssystem. Das Spielmenü bietet die weiteren Einstellungen und die Rückkehr zur Levelauswahl.
+Die [aktuelle Veröffentlichung](https://github.com/Kochen-und-Katze/pac-cat/releases/tag/gartenwege-v1.0.0.0) bietet drei vollständige Pakete:
 
-## Der neue Hund
+1. **Setup:** Herunterladen und dem deutschen Assistenten folgen. Er installiert für den aktuellen Windows-Benutzer, legt einen Startmenüeintrag an und bietet eine Desktopverknüpfung an. Anschließend **Pac Cat – Gartenwege** starten.
+2. **ZIP:** Rechtsklick → **Alle extrahieren**. Im entpackten Ordner **Pac-Cat.exe** doppelklicken.
+3. **USB:** Das USB-ZIP entpacken und den gesamten Spielordner auf den Stick kopieren. Dort **Pac-Cat.exe** starten. Alle fünf Dateien zusammenlassen.
 
-- Er verfolgt Pac Cat und kann bei Berührung Gesundheit abziehen.
-- Ein Auftritt dauert höchstens 15 Sekunden. In den letzten drei Sekunden zieht er sich ungefährlich zu einem Tunnel zurück und verschwindet spätestens am Zeitlimit.
-- Nach seinem Verschwinden oder seiner Niederlage folgen 60 Sekunden Pause bis zum nächsten Auftritt.
-- In Level 3 besiegt aktive P-Kraft den Hund und gibt 75 Punkte. Ab Level 4 schützt P vor Bissen, entfernt den Hund aber nicht. Goldene Knochen lassen den aktiven Hund vier Sekunden PLATZ machen.
-- Bestehende Schutzmechanismen bleiben wirksam. Menüs und Unterbrechungen zählen nicht als normale aktive Spielzeit.
+Benötigt werden Windows 10/11 und .NET Framework 4.8 oder 4.8.1. Das Setup meldet eine fehlende Laufzeit, lädt sie aber nicht automatisch nach. Ein modernes .NET-SDK ersetzt das .NET Framework nicht. Spiel und Setup sind unsigniert; Windows kann deshalb Warnungen anzeigen.
 
-Der Hund verwendet jetzt die freigestellte Comic-Darstellung des bereitgestellten Entwurfs. Während PLATZ erscheint eine liegende Pose mit Zustandsanzeige. Die Bewegungsdarstellung nutzt Blickrichtung und leichtes Wippen; eine vollständige Laufbildfolge ist noch nicht enthalten. Siehe [HUND-GRAFIK.md](HUND-GRAFIK.md). Die Entwicklerfassung kann die Hunderegel pro Welt und Level verändern; die Standard-Spielerfassung benötigt solche Einstellungen nicht.
+## Im Spiel
 
-## Speichern und Weitergabe
+Spielstand auswählen, **Gartenwege** öffnen und das Abenteuer beginnen oder einen vorhandenen Fortschritt fortsetzen. Die Einleitungsfilme führen durch die Geschichte. Sammle die angezeigten Gegenstände und beachte die jeweilige Levelaufgabe.
 
-Spielstände und gegebenenfalls Audio-Zwischenspeicher liegen im eigenen Windows-Benutzerordner. Das Spiel benötigt keinen Zugriff auf den ursprünglichen Entwicklungsordner. Jede exportierte Spielausgabe verwendet einen eigenen Speicherbereich; Spielstände der alten Veröffentlichung werden nicht automatisch übernommen.
+| Taste | Funktion |
+| --- | --- |
+| Pfeiltasten | Katze bewegen; in 3D vorwärts/rückwärts und drehen. |
+| C | Zwischen Draufsicht, Verfolger und Katzenaugen wechseln. |
+| M | Ton ein- oder ausschalten. |
+| Esc | Spielmenü/Pause. |
 
-Für eigene Levels brauchst du den getrennten Baukasten-Download. Eine reine Spieler-EXE öffnet keine `.pclevel`-Projekte. Entwickler können ihre Projekte in eine eigenständige Spiel-EXE exportieren.
+Weitere Hinweise und Einstellungen stehen im Spiel. Die Tiere und besonderen Sammelaufgaben werden über die Level eingeführt; nicht alle erscheinen gleichzeitig im ersten Level.
 
-## Spielgeräusche
-Diese Preview enthält kurze, vorläufige Testtöne für Sammeln, Geistkontakt und die Hundeereignisse. Entwickler können sie im vorhandenen Audio-Baukasten ändern. Siehe AUDIO.md. Eigene Klangzuordnungen werden in exportierte Spieler-EXEs eingebettet.
-Ab Level 4 werden fünf braune Knochen durch goldene ersetzt. PLATZ verlängert die Hundezeit nicht. Details: GOLDENE-KNOCHEN.md.
+**Ein neues Abenteuer ersetzt nach Bestätigung den Fortsetzungspunkt des ausgewählten Spielstands.** Zum Weiterspielen eines begonnenen Abenteuers die Fortsetzen-Funktion verwenden.
+
+## Spielstände sichern und auf einen anderen PC mitnehmen
+
+Spielstände und Einstellungen liegen im Benutzerprofil, nicht im Spielordner. Installierte und portable Gartenwege-Ausgabe teilen auf demselben PC unter demselben Windows-Benutzer denselben Speicherbereich; Entwicklerprofile bleiben getrennt.
+
+Zum Sichern das Spiel schließen, **Windows-Taste + R** drücken und eingeben:
+
+```text
+%LOCALAPPDATA%\PacCat1\Spieler\saves
+```
+
+Den Unterordner `c44651a85a85477790322f2469e4ea3c` vollständig sichern. Zum Übertragen auf dem zweiten PC dortige Spielstände zuerst separat sichern und anschließend den vollständigen Ordner am selben Speicherort ablegen. Das Spiel auf beiden PCs geschlossen halten. Ein USB-Stick überträgt diesen Ordner nicht automatisch.
+
+## Spätere Aktualisierungen
+
+Vor einem Update Spiel schließen und Spielstände sichern. Ein neueres Setup ersetzt die Programmdateien; normale Updates und normale Deinstallation sollen die persönlichen Spielstände erhalten. Bei der portablen Ausgabe eine neue Version vollständig in einen eigenen Ordner entpacken. Keine alten und neuen Programmdateien mischen.
+
+Es gibt kein automatisches Update. Die unveränderte Ausgabe 1.0.0.0 erhält durch die Aktualisierung dieser GitHub-Seite keine neuen Spielinhalte.
+
+## Auf einem zweiten PC ausprobieren
+
+Der unabhängige Zweit-PC-Test bleibt offen. Bitte dort Start/Installation, Verknüpfung, Gartenwege-Auswahl, Einleitungsfilm, Ton, alle drei Kameras sowie Speichern und Fortsetzen prüfen. Update und Deinstallation erst mit gesichertem Spielstand testen. Probleme mit Version, Windows-Version und Schritten zum Nachstellen [melden](https://github.com/Kochen-und-Katze/pac-cat/issues/new).
+
+[Zur Startseite](README.md) · [Entwicklungsstand](ENTWICKLUNG.md)

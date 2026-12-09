@@ -1,4 +1,14 @@
-# v0.5.0-preview
+# 9. Dezember 2026 – Gartenwege öffentlich verfügbar
+
+- Gartenwege 1.0.0.0 als Setup, ZIP und USB-Paket veröffentlicht; identisch zur privaten Veröffentlichung vom 30. Oktober, ohne neuen Build.
+- Startseite und Anleitung auf die zwölf fertigen Gartenwege-Level und .NET Framework 4.8 aktualisiert.
+- [Entwicklungsausblick](ENTWICKLUNG.md) mit Sommergarten und Eisbahn; diese Erweiterungen sind nicht Teil von 1.0.0.0.
+- Vorhandene historische Releases unverändert erhalten.
+- Unabhängiger Praxistest auf einem zweiten Windows-PC weiterhin offen.
+
+## Historische Vorschauversionen
+
+### v0.5.0-preview
 
 - Neue Comic-Hundedarstellung aus dem bereitgestellten Entwurf, mit transparentem Hintergrund für das Labyrinth.
 - Liegende PLATZ-Pose aus demselben Entwurf abgeleitet; Zustandsanzeige und verbleibende PLATZ-Zeit bleiben sichtbar.

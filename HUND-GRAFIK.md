@@ -1,3 +1,5 @@
+> **Historische Dokumentation zur Vorschau v0.5.0 und älter.** Für Gartenwege 1.0.0.0 bitte die [aktuelle Spielanleitung](ANLEITUNG.md) verwenden. Der hier beschriebene Baukasten ist kein Bestandteil der aktuellen Spielerausgabe.
+
 # Der Comic-Hund in v0.5.0-preview
 
 Der Hund erhält die Comic-Darstellung des bereitgestellten Entwurfs. Die normale Pose verwendet die freigestellte Originalzeichnung mit transparentem Hintergrund. Für das Kommando PLATZ wurde daraus mit ImageGen eine liegende Pose abgeleitet.

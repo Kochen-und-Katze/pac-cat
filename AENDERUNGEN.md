@@ -1,4 +1,4 @@
-# 9. Dezember 2026 – Gartenwege öffentlich verfügbar
+# 10. Dezember 2026 – Gartenwege öffentlich verfügbar
 
 - Gartenwege 1.0.0.0 als Setup, ZIP und USB-Paket veröffentlicht; identisch zur privaten Veröffentlichung vom 30. Oktober, ohne neuen Build.
 - Startseite und Anleitung auf die zwölf fertigen Gartenwege-Level und .NET Framework 4.8 aktualisiert.
@@ -33,3 +33,4 @@ Bisherige Releases einschließlich v0.4.0-preview bleiben unverändert. Quellcod
 Details, Bedienung und Prüfumfang: [GOLDENE-KNOCHEN.md](GOLDENE-KNOCHEN.md).
 
 Bisherige Releases bleiben unverändert. Quellcode bleibt lokal; es gibt kein automatisches Update.
+

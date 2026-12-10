@@ -1,9 +1,16 @@
+# 10. Dezember 2026 – Spielzugang nur nach persönlicher Freigabe
+
+- Öffentliche Spiel- und Baukasten-Downloads aller sechs bisherigen Veröffentlichungen zurückgezogen; Dateien unverändert als nicht öffentliche Entwürfe erhalten.
+- Alle 23 bisherigen direkten Downloadlinks ohne Anmeldung geprüft: kein Zugriff.
+- Projektvorstellung und Entwicklungsbilder bleiben sichtbar. [Spielzugang per E-Mail anfragen](SPIELZUGANG.md).
+- Die nachfolgende öffentliche Bereitstellung war kurzzeitig aktiv und ist durch diese Zugangsregel ersetzt. Bereits erhaltene Kopien lassen sich nicht zurückrufen.
+
 # 10. Dezember 2026 – Gartenwege öffentlich verfügbar
 
 - Gartenwege 1.0.0.0 als Setup, ZIP und USB-Paket veröffentlicht; identisch zur privaten Veröffentlichung vom 30. Oktober, ohne neuen Build.
 - Startseite und Anleitung auf die zwölf fertigen Gartenwege-Level und .NET Framework 4.8 aktualisiert.
 - [Entwicklungsausblick](ENTWICKLUNG.md) mit Sommergarten und Eisbahn; diese Erweiterungen sind nicht Teil von 1.0.0.0.
-- Vorhandene historische Releases unverändert erhalten.
+- Die Inhalte historischer Releases wurden damals unverändert erhalten; auch deren Downloads sind inzwischen zurückgezogen.
 - Unabhängiger Praxistest auf einem zweiten Windows-PC weiterhin offen.
 
 ## Historische Vorschauversionen
@@ -18,7 +25,7 @@
 
 Grafik und praktische Vergleichsschritte: [HUND-GRAFIK.md](HUND-GRAFIK.md).
 
-Bisherige Releases einschließlich v0.4.0-preview bleiben unverändert. Quellcode bleibt lokal; es gibt kein automatisches Update.
+Historischer Stand: Inhalte bisheriger Releases blieben unverändert. Ihre Downloads sind inzwischen zurückgezogen. Quellcode bleibt lokal; es gibt kein automatisches Update.
 
 ## v0.4.0-preview
 
@@ -32,5 +39,5 @@ Bisherige Releases einschließlich v0.4.0-preview bleiben unverändert. Quellcod
 
 Details, Bedienung und Prüfumfang: [GOLDENE-KNOCHEN.md](GOLDENE-KNOCHEN.md).
 
-Bisherige Releases bleiben unverändert. Quellcode bleibt lokal; es gibt kein automatisches Update.
+Historischer Stand: Die Inhalte bisheriger Releases blieben unverändert; ihre Downloads sind inzwischen zurückgezogen. Quellcode bleibt lokal; es gibt kein automatisches Update.
 

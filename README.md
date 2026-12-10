@@ -2,48 +2,49 @@
 
 Mit **Speedy und Micky** durch Labyrinthe streifen, Futter sammeln und tierische Herausforderungen meistern: Pac Cat ist ein Kinderspiel, dessen Gestaltung und Tempo besonders Sechs- bis Achtjährige im Blick haben.
 
-**Jetzt spielbar: Gartenwege 1.0.0.0 mit zwölf fertigen Leveln, Einleitungsfilmen und Abschlussfilm.** Zum Spielen braucht ihr keinen Baukasten und keine Programmierkenntnisse.
+Hier könnt ihr das Projekt kennenlernen und Bilder ansehen. **Das Spiel wird ausschließlich nach persönlicher Freigabe weitergegeben. Es gibt keinen freien Spieldownload.**
 
-## Herunterladen und losspielen
+## Spielzugang per E-Mail anfragen
 
-| So möchtet ihr spielen | Download | Danach |
-| --- | --- | --- |
-| Mit Windows-Installation | [Setup herunterladen](https://github.com/Kochen-und-Katze/pac-cat/releases/download/gartenwege-v1.0.0.0/Pac-Cat-1-Gartenwege-1.0.0.0-Setup.exe) | Assistenten ausführen, anschließend **Pac Cat – Gartenwege** starten. |
-| Ohne Installation | [Spiel als ZIP herunterladen](https://github.com/Kochen-und-Katze/pac-cat/releases/download/gartenwege-v1.0.0.0/Pac-Cat-1-Gartenwege-1.0.0.0-ZIP.zip) | Vollständig entpacken und **Pac-Cat.exe** starten. |
-| Vom USB-Stick | [USB-Spielordner als ZIP](https://github.com/Kochen-und-Katze/pac-cat/releases/download/gartenwege-v1.0.0.0/Pac-Cat-1-Gartenwege-1.0.0.0-USB.zip) | Entpackten Ordner vollständig auf den Stick kopieren und dort **Pac-Cat.exe** starten. |
+Möchtest du **Pac Cat 1 – Gartenwege 1.0.0.0** ausprobieren? Schreibe Michael eine E-Mail:
 
-Alle drei Pakete enthalten dasselbe Spiel. Bitte **alle fünf Dateien zusammenlassen** und nicht direkt im ZIP spielen. Die automatisch von GitHub angebotenen „Source code“-Archive sind keine Spielerdownloads.
+### [✉ Spielzugang anfragen](mailto:m.nottke71@gmail.com?subject=Pac%20Cat%20%E2%80%93%20Anfrage%20zum%20Spielzugang)
 
-[Alle Dateien und Prüfsummen](https://github.com/Kochen-und-Katze/pac-cat/releases/tag/gartenwege-v1.0.0.0) · [Spielanleitung](ANLEITUNG.md) · [Entwicklungsstand und Bilder](ENTWICKLUNG.md)
+**m.nottke71@gmail.com** · Betreff: **Pac Cat – Anfrage zum Spielzugang**
 
-## Was in Gartenwege enthalten ist
+Ein kurzer Gruß und die Information, dass du Gartenwege ausprobieren möchtest, genügen. Michael entscheidet persönlich über die Freigabe und antwortet mit den weiteren Schritten. Eine Anfrage löst keinen automatischen Download aus.
+
+Bitte keine E-Mail-Adressen oder persönlichen Angaben in öffentliche GitHub-Issues schreiben. Die bisherigen öffentlichen Spiel- und Baukasten-Downloads sind zurückgezogen; auch ältere direkte Downloadlinks geben die Pakete nicht mehr frei.
+
+[Bilder und Entwicklungsstand](ENTWICKLUNG.md) · [So funktioniert die Freigabe](SPIELZUGANG.md) · [Spielanleitung nach Freigabe](ANLEITUNG.md)
+
+## Was Gartenwege bietet
+
+Die fertiggestellte erste Spielwelt umfasst **zwölf Level mit Einleitungsfilmen und Abschlussfilm**:
 
 - Zwölf ausgearbeitete Labyrinthe mit aufeinander aufbauenden Aufgaben.
-- Einleitungsfilme und ein gemeinsamer Abschlussfilm.
-- Sammelgegenstände, Katzenkinder und die bereits entwickelten Tierbegegnungen – passend zum jeweiligen Level.
+- Sammelgegenstände, Katzenkinder und tierische Begegnungen passend zum jeweiligen Level.
 - Draufsicht, Verfolgerperspektive und Katzenaugenansicht; **C** wechselt die Kamera.
 - Spielgeräusche, persönliche Spielstände und Fortsetzen eines Abenteuers.
 
-## Voraussetzungen und Spielstände
+Zum Spielen wird kein Entwicklerbaukasten benötigt. Nach persönlicher Freigabe kann die vorhandene Ausgabe als Windows-Setup oder als vollständiges portables Paket bereitgestellt werden.
 
-**Windows 10 oder 11 mit .NET Framework 4.8 beziehungsweise 4.8.1.** Das Setup prüft diese Voraussetzung. Eine zusätzliche Entwicklungsumgebung ist nicht nötig; nach dem Download kann das Spiel offline laufen.
+## Voraussetzungen
 
-Spiel und Setup sind noch nicht digital signiert. Windows kann deshalb einen unbekannten Herausgeber anzeigen. Die [SHA-256-Prüfsummen](https://github.com/Kochen-und-Katze/pac-cat/releases/download/gartenwege-v1.0.0.0/SHA256SUMS.txt) erlauben den Vergleich mit den bereitgestellten Dateien.
+Vorgesehen sind **Windows 10 oder 11 mit .NET Framework 4.8 beziehungsweise 4.8.1**. Nach dem Erhalt kann das Spiel bei vorhandener Laufzeit offline laufen. Spiel und Setup sind noch nicht digital signiert; Windows kann deshalb einen unbekannten Herausgeber anzeigen.
 
-Spielstände liegen im Windows-Benutzerprofil, getrennt von den Programmdateien. Installation und portable Ausgabe teilen auf demselben PC unter demselben Benutzer ihren Spielerfortschritt. Ein USB-Stick nimmt die Spielstände **nicht automatisch** mit. Sicherung und Updates sind in der [Anleitung](ANLEITUNG.md) erklärt.
-
-Die Pakete wurden auf Inhalt und Installation geprüft; Installation und Spielstart wurden auf dem Entwicklungs-PC erprobt. **Der Praxistest auf einem unabhängigen zweiten Windows-PC steht noch aus.** Es gibt keine Garantie für jede Hardwarekonfiguration.
+Installation und Spielstart wurden auf dem Entwicklungs-PC erprobt. **Der Praxistest auf einem unabhängigen zweiten Windows-PC steht noch aus.** Spielstände liegen im Windows-Benutzerprofil; der USB-Stick überträgt sie nicht automatisch. Einzelheiten stehen in der [Spielanleitung](ANLEITUNG.md).
 
 ## Was als Nächstes entsteht
 
 Die lokale Testversion ist bereits weiter: Ein Sommergarten ergänzt Gartenwege, eine Eisbahn ergänzt Winterzauber. Außerdem entstehen weitere Winteraufgaben, individuelle Labyrinthe, Fußtunnel und gemeinsame Tierfunktionen.
 
-**Diese Erweiterungen sind nicht in Gartenwege 1.0.0.0 enthalten.** Winterzauber, Zauberwald, Sonnenküste und Herbstlichter sind noch keine veröffentlichten fertigen Spielwelten. Bilder und die genaue Abgrenzung stehen unter [Entwicklung](ENTWICKLUNG.md).
+**Diese Erweiterungen sind nicht in Gartenwege 1.0.0.0 enthalten.** Winterzauber, Zauberwald, Sonnenküste und Herbstlichter sind noch keine veröffentlichten fertigen Spielwelten. [Bilder und Abgrenzung ansehen](ENTWICKLUNG.md).
 
-## Über dieses Projekt
+## Angucken ja – Spielzugang nur nach Freigabe
 
-Dieses öffentliche Repository ist die Anlaufstelle für Spieler: Downloads, Anleitungen, Bilder und Entwicklungsnachrichten. Der vollständige Quellcode wird separat privat gepflegt. Es wird hier keine Open-Source-Lizenz für Spielcode oder Grafiken vergeben; siehe [Quellen und Nutzungsrechte](QUELLEN.md).
+Dieses öffentliche Repository dient der Vorstellung des Projekts. Es enthält Beschreibungen, Bilder und Anleitungen, aber keinen vollständigen Spielquellcode und keine öffentlich zugänglichen Spielpakete. GitHubs „Code → Download ZIP“ lädt nur diesen öffentlichen Seiteninhalt herunter, nicht das Spiel.
 
-[Änderungen](AENDERUNGEN.md) · [Frage oder Fehler melden](https://github.com/Kochen-und-Katze/pac-cat/issues/new) · [Ältere Vorschauversionen](https://github.com/Kochen-und-Katze/pac-cat/releases)
+Die Spielquellen werden privat gepflegt. Es wird hier keine allgemeine Open-Source-Lizenz für Spielcode oder Grafiken vergeben; siehe [Quellen und Nutzungsrechte](QUELLEN.md). Eine erhaltene Spielerfassung bitte nur im vereinbarten Rahmen nutzen und nicht ohne Erlaubnis weitergeben.
 
-Bei einer Fehlermeldung helfen Paketversion, Windows-Version, Level, Kamera und kurze Schritte zum Nachstellen. Bitte keine persönlichen Spielstände oder privaten Desktop-Inhalte ungeprüft öffentlich anhängen. Die alten Baukasten- und Preview-Downloads bleiben als historische Fassungen erhalten; sie sind nicht die aktuelle Gartenwege-Spielerausgabe.
+[Änderungen](AENDERUNGEN.md) · [Frage oder Fehler melden](https://github.com/Kochen-und-Katze/pac-cat/issues/new)

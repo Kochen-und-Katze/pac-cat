@@ -2,9 +2,11 @@
 
 ## Starten
 
-Die [aktuelle Veröffentlichung](https://github.com/Kochen-und-Katze/pac-cat/releases/tag/gartenwege-v1.0.0.0) bietet drei vollständige Pakete:
+**Diese Anleitung gilt nach persönlicher Freigabe.** Zuerst den [Spielzugang per E-Mail anfragen](SPIELZUGANG.md). Die Spielpakete sind nicht mehr öffentlich herunterladbar.
 
-1. **Setup:** Herunterladen und dem deutschen Assistenten folgen. Er installiert für den aktuellen Windows-Benutzer, legt einen Startmenüeintrag an und bietet eine Desktopverknüpfung an. Anschließend **Pac Cat – Gartenwege** starten.
+Nach Erhalt deiner freigegebenen Ausgabe:
+
+1. **Setup:** Die persönlich erhaltene Datei öffnen und dem deutschen Assistenten folgen. Er installiert für den aktuellen Windows-Benutzer, legt einen Startmenüeintrag an und bietet eine Desktopverknüpfung an. Anschließend **Pac Cat – Gartenwege** starten.
 2. **ZIP:** Rechtsklick → **Alle extrahieren**. Im entpackten Ordner **Pac-Cat.exe** doppelklicken.
 3. **USB:** Das USB-ZIP entpacken und den gesamten Spielordner auf den Stick kopieren. Dort **Pac-Cat.exe** starten. Alle fünf Dateien zusammenlassen.
 

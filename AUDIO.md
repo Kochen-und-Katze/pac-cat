@@ -1,3 +1,5 @@
+> **Zugang geändert:** Die früheren Spiel- und Baukasten-Downloads sind zurückgezogen. [Spielzugang nur per E-Mail anfragen](SPIELZUGANG.md).
+
 > **Historische Dokumentation zur Vorschau v0.5.0 und älter.** Für Gartenwege 1.0.0.0 bitte die [aktuelle Spielanleitung](ANLEITUNG.md) verwenden. Der hier beschriebene Baukasten ist kein Bestandteil der aktuellen Spielerausgabe.
 
 # Spielgeräusche im vorhandenen Audio-Baukasten
@@ -29,8 +31,10 @@ Ein neuer Baukasten und die Standard-Spielerfassung enthalten vierzehn kurze, un
 | Hund bellt | Das Hundemodul meldet Bellen |
 | Hund versucht anzugreifen | Ein Kontaktangriff wird versucht |
 | Hund beißt | Der Angriff zieht tatsächlich Gesundheit oder ein Leben ab |
-| Hund mit P besiegt | Bis Level 3: Hund durch P-Kraft besiegt; 75 Punkte |
-| Goldener Knochen | Gold wird harmlos eingesammelt |
+| Hund mit P besiegt | Bis Level 3: Hund durch P-Kraft besiegt; 75 Punkte |
+
+| Goldener Knochen | Gold wird harmlos eingesammelt |
+
 | Hund macht PLATZ | Ein aktiver Hund beginnt seine Stillhaltephase |
 
 Angriff und Biss sind getrennt. Schutz kann den Biss verhindern, während der Angriffston dennoch gespielt wird. Ein P-Sieg löst keinen Angriff oder Biss aus. Schnelle Wiederholungen desselben Klangereignisses werden begrenzt; unterschiedliche Ereignisse können gleichzeitig erklingen.
@@ -50,5 +54,6 @@ Geräuschdateien sind auf 20 MB je Zuordnung begrenzt. Nur Inhalte verwenden, de
 Technisch geprüft wurden Vorschau und fortschreitende Windows-Abspielposition, Speichern/Neuladen, Ausschnitt/Lautstärke, Kopieren des Arbeitsordners, tatsächliche Sammel-/Geist-/Hundeereignisse, Schutz und P-Sieg, eigene Levelprojekttests und eigenständige Spielerexporte. Bestehende Audio- und Hundetests bestehen weiterhin.
 
 Bitte selbst prüfen: Klangqualität, gewünschte Lautstärken und mögliche störende Überlagerungen. Es gab keinen unabhängigen Hörtest sämtlicher Situationen und keinen Test auf einem fremden Windows-PC.
-
+
+
 Ab Level 4 besiegt P den Hund nicht mehr. Gold- und PLATZ-Ereignisse werden in der bestehenden Verwaltung zugeordnet; vorhandene Zuordnungen werden beim ersten Start erhalten und nur die zwei fehlenden neuen Einträge ergänzt.

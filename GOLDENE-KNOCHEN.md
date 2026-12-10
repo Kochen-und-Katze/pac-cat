@@ -1,3 +1,5 @@
+> **Zugang geändert:** Die früheren Spiel- und Baukasten-Downloads sind zurückgezogen. [Spielzugang nur per E-Mail anfragen](SPIELZUGANG.md).
+
 > **Historische Dokumentation zur Vorschau v0.5.0 und älter.** Für Gartenwege 1.0.0.0 bitte die [aktuelle Spielanleitung](ANLEITUNG.md) verwenden. Der hier beschriebene Baukasten ist kein Bestandteil der aktuellen Spielerausgabe.
 
 # Goldene Knochen und Hundestrategie ab Level 4

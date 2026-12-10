@@ -1,8 +1,10 @@
 # Was bereits spielbar ist und woran wir arbeiten
 
-Stand: **9. Dezember 2026**. Die folgenden Bereiche sind bewusst unterschieden, damit die Bilder keine falschen Erwartungen an den Download wecken.
+Entwicklungsstand: **9. Dezember 2026**; Zugangshinweis aktualisiert am **10. Dezember 2026**.
 
-| Bereich | Gartenwege 1.0.0.0 zum Download | Lokale Entwicklung |
+**Spielzugang nur nach persönlicher Freigabe:** [Per E-Mail anfragen](SPIELZUGANG.md). Die folgenden Bereiche sind bewusst unterschieden, damit die Bilder keine falschen Erwartungen an den Download wecken.
+
+| Bereich | Gartenwege 1.0.0.0 nach Freigabe | Lokale Entwicklung |
 | --- | --- | --- |
 | Gartenwege | Zwölf fertige Level mit Einleitungs- und Abschlussfilm | Zusätzlich Sommergarten-Zugänge in allen zwölf Leveln |
 | Winterzauber | Nicht enthalten | Zwölf individuelle Grundrisse; ausgearbeitete frühe Winteraufgaben, Ski/Rodeln, Nikolaus und Eisbahn-Zugänge in allen zwölf Leveln |
@@ -35,4 +37,4 @@ Die offenen Befunde betreffen unter anderem Welt-/Levelzuordnung, Vorrang gespei
 
 Bildwirkung, Spielgefühl für Kinder und Leistung auf älteren PCs bleiben zusätzlich praktisch zu beurteilen. Die übrigen Welten werden erst dann als fertige Spielerinhalte bereitgestellt, wenn ihre Ausarbeitung und Prüfung abgeschlossen sind. Ein Veröffentlichungstermin ist noch nicht festgelegt.
 
-[Gartenwege herunterladen](README.md#herunterladen-und-losspielen) · [Änderungen](AENDERUNGEN.md)
+[Spielzugang anfragen](SPIELZUGANG.md) · [Änderungen](AENDERUNGEN.md)

@@ -1,0 +1,51 @@
+[Startseite](README.md) · [Tagebuch](TAGEBUCH.md) · [Spielzugang](SPIELZUGANG.md)
+
+# Mit Speedy und Micky unterwegs
+
+**Einblicke in die Entwicklung vom 13. Dezember 2026.** Klick auf ein Bild für die große Ansicht. Die neuen Katzen, Zusatzbereiche und weiteren Welten sind eine Vorschau. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+
+| Speedy im Porträt | Micky im Porträt |
+|:---:|:---:|
+| [![Speedy im Porträt](bilder/speedy.png)](bilder/speedy.png) | [![Micky im Porträt](bilder/micky.png)](bilder/micky.png) |
+| Achte auf die Ringe am Schwanz. | Erkennst du den schwarzen Fleck am Auge? |
+
+## Vom Sommergarten auf die Eisbahn
+
+| Verfolger · Sommergarten | Verfolger · Winterzauber |
+|:---:|:---:|
+| [![Verfolger · Sommergarten](bilder/park-sFollow.jpg)](bilder/park-sFollow.jpg) | [![Verfolger · Winterzauber](bilder/eis-sFollow.jpg)](bilder/eis-sFollow.jpg) |
+| Zu zweit auf dem Gartenweg. Hinter dem Stern geht es um die Kurve. | Auf Kufen zwischen den Geschenken. Links fährt Speedy, rechts Micky. |
+
+| Katzenaugen · Am Gartenzaun | Katzenaugen · Am Eisrand |
+|:---:|:---:|
+| [![Katzenaugen · Am Gartenzaun](bilder/park-mCatEyes.jpg)](bilder/park-mCatEyes.jpg) | [![Katzenaugen · Am Eisrand](bilder/eis-sCatEyes.jpg)](bilder/eis-sCatEyes.jpg) |
+| Aus Mickys Höhe reichen die Blüten bis über den Zaun. | Von hier sieht Speedy die ersten beiden Adventspäckchen direkt vor sich. |
+
+| Vogelperspektive · Garten | Vogelperspektive · Eisbahn |
+|:---:|:---:|
+| [![Vogelperspektive · Garten](bilder/park-sOverhead.jpg)](bilder/park-sOverhead.jpg) | [![Vogelperspektive · Eisbahn](bilder/eis-sOverhead.jpg)](bilder/eis-sOverhead.jpg) |
+| Von oben lassen sich die Wege zwischen den Beeten verfolgen. | Der helle Streifen quer über das Eis führt zum Rückweg. |
+
+## Fünf Welten aus der Vogelperspektive
+
+Jeweils das erste Labyrinth der Testfassung. In Gartenwege und Winterzauber führen die grünen Tore in die Zusatzbereiche.
+
+| Gartenwege | Winterzauber |
+|:---:|:---:|
+| [![Gartenwege](bilder/garden.png)](bilder/garden.png) | [![Winterzauber](bilder/winter.png)](bilder/winter.png) |
+| Wo führt der Weg zum Sommergarten hin? | Die blauen Eisflächen verändern, wie sich die Katze bewegt. |
+
+| Zauberwald | Sonnenküste |
+|:---:|:---:|
+| [![Zauberwald](bilder/forest.png)](bilder/forest.png) | [![Sonnenküste](bilder/coast.png)](bilder/coast.png) |
+| Schau dir die Abzweigungen in der Mitte an. | Wie kommst du vom unteren Rand zum Katzenbaum? |
+
+### Herbstlichter
+
+[![Herbstlichter – das erste Labyrinth](bilder/autumn.png)](bilder/autumn.png)
+
+Auch hier steht der Grundriss. An den Geschichten und besonderen Aufgaben der späteren Welten wird noch gearbeitet.
+
+Die Porträts entstanden mit den Spielmodellen in einer eigenen Ansicht. Die Szenen zeigen Testläufe, bei den 3D-Bildern ohne eingeblendete Testhinweise.
+
+[Zum Entwicklungstagebuch](TAGEBUCH.md) · [Zurück zur Startseite](README.md)

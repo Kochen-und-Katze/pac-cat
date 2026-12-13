@@ -1,3 +1,7 @@
+# 13. Dezember 2026 – Neue Projektvorstellung
+
+[Porträts, drei Kameraperspektiven und fünf Labyrinthe](GALERIE.md) sowie das [Entwicklungstagebuch](TAGEBUCH.md) ergänzen die Startseite. Die Spielerausgabe und die persönliche Freigabe bleiben unverändert.
+
 # 10. Dezember 2026 – Spielzugang nur nach persönlicher Freigabe
 
 - Öffentliche Spiel- und Baukasten-Downloads aller sechs bisherigen Veröffentlichungen zurückgezogen; Dateien unverändert als nicht öffentliche Entwürfe erhalten.
@@ -40,4 +44,5 @@ Historischer Stand: Inhalte bisheriger Releases blieben unverändert. Ihre Downl
 Details, Bedienung und Prüfumfang: [GOLDENE-KNOCHEN.md](GOLDENE-KNOCHEN.md).
 
 Historischer Stand: Die Inhalte bisheriger Releases blieben unverändert; ihre Downloads sind inzwischen zurückgezogen. Quellcode bleibt lokal; es gibt kein automatisches Update.
+
 

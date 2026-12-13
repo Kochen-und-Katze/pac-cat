@@ -1,50 +1,41 @@
-# Pac Cat – ein Katzenabenteuer für Windows
+[![Pac Cat – Speedy und Micky auf vier Pfoten durchs Labyrinth](bilder/pac-cat.png)](GALERIE.md)
 
-Mit **Speedy und Micky** durch Labyrinthe streifen, Futter sammeln und tierische Herausforderungen meistern: Pac Cat ist ein Kinderspiel, dessen Gestaltung und Tempo besonders Sechs- bis Achtjährige im Blick haben.
+**[Bildergalerie](GALERIE.md) · [Entwicklungstagebuch](TAGEBUCH.md) · [Spielzugang anfragen](SPIELZUGANG.md)**
 
-Hier könnt ihr das Projekt kennenlernen und Bilder ansehen. **Das Spiel wird ausschließlich nach persönlicher Freigabe weitergegeben. Es gibt keinen freien Spieldownload.**
+# Wohin führen die nächsten Pfotenspuren?
 
-## Spielzugang per E-Mail anfragen
+Hinter der Hecke wartet ein Futternapf. Zwei Abzweigungen weiter liegt ein goldener Knochen. Aber wo steckt der Hund? Mit **C** wechselst du von der Übersicht direkt hinter deine Katze und bis auf Augenhöhe mit ihr. Plötzlich sieht der vertraute Weg ganz anders aus.
 
-Möchtest du **Pac Cat 1 – Gartenwege 1.0.0.0** ausprobieren? Schreibe Michael eine E-Mail:
+**Pac Cat** ist ein Labyrinthspiel für Windows, besonders für Kinder von sechs bis acht Jahren und ihre Familien.
 
-### [✉ Spielzugang anfragen](mailto:m.nottke71@gmail.com?subject=Pac%20Cat%20%E2%80%93%20Anfrage%20zum%20Spielzugang)
+## Gartenwege spielen
 
-**m.nottke71@gmail.com** · Betreff: **Pac Cat – Anfrage zum Spielzugang**
+Die bisherige Spielerausgabe **Gartenwege 1.0.0.0** umfasst zwölf Level mit Einleitungsfilmen und Abschlussfilm. Sammle Futter, finde die Katzenkinder und setze dein Abenteuer später mit deinem eigenen Spielstand fort.
 
-Ein kurzer Gruß und die Information, dass du Gartenwege ausprobieren möchtest, genügen. Michael entscheidet persönlich über die Freigabe und antwortet mit den weiteren Schritten. Eine Anfrage löst keinen automatischen Download aus.
+**[Michael per E-Mail um Spielzugang bitten](mailto:m.nottke71@gmail.com?subject=Pac%20Cat%20%E2%80%93%20Anfrage%20zum%20Spielzugang)** · m.nottke71@gmail.com
 
-Bitte keine E-Mail-Adressen oder persönlichen Angaben in öffentliche GitHub-Issues schreiben. Die bisherigen öffentlichen Spiel- und Baukasten-Downloads sind zurückgezogen; auch ältere direkte Downloadlinks geben die Pakete nicht mehr frei.
+Michael entscheidet persönlich über jede Anfrage. Hier gibt es keinen öffentlichen Spieldownload. Bitte schickt persönliche Angaben nur per E-Mail.
 
-[Bilder und Entwicklungsstand](ENTWICKLUNG.md) · [So funktioniert die Freigabe](SPIELZUGANG.md) · [Spielanleitung nach Freigabe](ANLEITUNG.md)
+## Aus der Entwicklung · Speedy und Micky
 
-## Was Gartenwege bietet
+| Speedy | Micky |
+|:---:|:---:|
+| [![Speedy](bilder/speedy.png)](bilder/speedy.png) | [![Micky](bilder/micky.png)](bilder/micky.png) |
+| Oranges Tigerfell, helle Pfoten und ein neugieriger Blick. | Weißes Lätzchen, dunkle Flecken und eine helle Schwanzspitze. |
 
-Die fertiggestellte erste Spielwelt umfasst **zwölf Level mit Einleitungsfilmen und Abschlussfilm**:
+Die Porträts zeigen die neuen 3D-Modelle. Im Sommergarten und auf der Eisbahn könnt ihr die beiden schon zusammen sehen. Diese Vorschau geht über die bisherige Spielerausgabe hinaus.
 
-- Zwölf ausgearbeitete Labyrinthe mit aufeinander aufbauenden Aufgaben.
-- Sammelgegenstände, Katzenkinder und tierische Begegnungen passend zum jeweiligen Level.
-- Draufsicht, Verfolgerperspektive und Katzenaugenansicht; **C** wechselt die Kamera.
-- Spielgeräusche, persönliche Spielstände und Fortsetzen eines Abenteuers.
+[![Gemeinsam auf dem Gartenweg – Vorschau aus der Entwicklung](bilder/park-sFollow.jpg)](GALERIE.md)
 
-Zum Spielen wird kein Entwicklerbaukasten benötigt. Nach persönlicher Freigabe kann die vorhandene Ausgabe als Windows-Setup oder als vollständiges portables Paket bereitgestellt werden.
+[Alle fünf Welten ansehen](GALERIE.md) · [Was steckt in welcher Fassung?](ENTWICKLUNG.md)
 
-## Voraussetzungen
+<details>
+<summary>Windows, Installation und Spielstände</summary>
 
-Vorgesehen sind **Windows 10 oder 11 mit .NET Framework 4.8 beziehungsweise 4.8.1**. Nach dem Erhalt kann das Spiel bei vorhandener Laufzeit offline laufen. Spiel und Setup sind noch nicht digital signiert; Windows kann deshalb einen unbekannten Herausgeber anzeigen.
+Für Windows 10 oder 11 mit .NET Framework 4.8 oder 4.8.1. Nach Freigabe sind Setup und portable Fassung möglich. Das Spiel läuft mit installierter Laufzeit offline. Spielstände bleiben im Windows-Benutzerprofil. Spiel und Setup sind noch unsigniert. Der unabhängige Test auf einem zweiten PC steht aus.
 
-Installation und Spielstart wurden auf dem Entwicklungs-PC erprobt. **Der Praxistest auf einem unabhängigen zweiten Windows-PC steht noch aus.** Spielstände liegen im Windows-Benutzerprofil; der USB-Stick überträgt sie nicht automatisch. Einzelheiten stehen in der [Spielanleitung](ANLEITUNG.md).
+[Spielanleitung](ANLEITUNG.md) · [Goldene Knochen](GOLDENE-KNOCHEN.md)
 
-## Was als Nächstes entsteht
+</details>
 
-Die lokale Testversion ist bereits weiter: Ein Sommergarten ergänzt Gartenwege, eine Eisbahn ergänzt Winterzauber. Außerdem entstehen weitere Winteraufgaben, individuelle Labyrinthe, Fußtunnel und gemeinsame Tierfunktionen.
-
-**Diese Erweiterungen sind nicht in Gartenwege 1.0.0.0 enthalten.** Winterzauber, Zauberwald, Sonnenküste und Herbstlichter sind noch keine veröffentlichten fertigen Spielwelten. [Bilder und Abgrenzung ansehen](ENTWICKLUNG.md).
-
-## Angucken ja – Spielzugang nur nach Freigabe
-
-Dieses öffentliche Repository dient der Vorstellung des Projekts. Es enthält Beschreibungen, Bilder und Anleitungen, aber keinen vollständigen Spielquellcode und keine öffentlich zugänglichen Spielpakete. GitHubs „Code → Download ZIP“ lädt nur diesen öffentlichen Seiteninhalt herunter, nicht das Spiel.
-
-Die Spielquellen werden privat gepflegt. Es wird hier keine allgemeine Open-Source-Lizenz für Spielcode oder Grafiken vergeben; siehe [Quellen und Nutzungsrechte](QUELLEN.md). Eine erhaltene Spielerfassung bitte nur im vereinbarten Rahmen nutzen und nicht ohne Erlaubnis weitergeben.
-
-[Änderungen](AENDERUNGEN.md) · [Frage oder Fehler melden](https://github.com/Kochen-und-Katze/pac-cat/issues/new)
+GitHubs ZIP-Funktion speichert nur die öffentliche Präsentation samt Dokumentation und Bildern. Spielpakete und Spielquellen bleiben privat. [Quellen und Nutzungsrechte](QUELLEN.md) · [Änderungen](AENDERUNGEN.md)

@@ -35,3 +35,7 @@ Die goldenen Knochen verwenden die bestehende Knochenform mit einer im Spielcode
 Die normale Hundedarstellung wurde aus dem vom Projekteigentümer bereitgestellten Comic-Entwurf freigestellt. Die liegende PLATZ-Pose wurde mit ImageGen aus diesem Entwurf abgeleitet. Die Erzeugungs- und Bearbeitungsprotokolle bleiben lokal; das Paket enthält die benötigten Spielgrafiken.
 
 Es wurden dafür keine zusätzlichen fremden Bildvorlagen aus dem Internet übernommen. Die Herkunftsangaben zum bereitgestellten Entwurf richten sich nach der Erklärung des Projekteigentümers unter „Spielgrafiken“. Daraus wird keine allgemeine Open-Source- oder CC0-Lizenz für die Hundegrafiken abgeleitet.
+
+## Projektbilder vom 13. Dezember 2026
+
+Titelbild und Porträts wurden mit den 3D-Modellen von Pac Cat für diese Präsentation gerendert. Die Galerie zeigt außerdem Aufnahmen aus isolierten Spieltests, in den 3D-Ansichten ohne Testhinweise.

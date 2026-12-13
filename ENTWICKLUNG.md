@@ -1,33 +1,23 @@
 # Was bereits spielbar ist und woran wir arbeiten
 
-Entwicklungsstand: **9. Dezember 2026**; Zugangshinweis aktualisiert am **10. Dezember 2026**.
+Entwicklungsstand: **13. Dezember 2026**; Zugangshinweis aktualisiert am **10. Dezember 2026**.
 
 **Spielzugang nur nach persönlicher Freigabe:** [Per E-Mail anfragen](SPIELZUGANG.md). Die folgenden Bereiche sind bewusst unterschieden, damit die Bilder keine falschen Erwartungen an den Download wecken.
 
-| Bereich | Gartenwege 1.0.0.0 nach Freigabe | Lokale Entwicklung |
+| Bereich | Gartenwege 1.0.0.0 nach Freigabe | Private Testfassung |
 | --- | --- | --- |
 | Gartenwege | Zwölf fertige Level mit Einleitungs- und Abschlussfilm | Zusätzlich Sommergarten-Zugänge in allen zwölf Leveln |
 | Winterzauber | Nicht enthalten | Zwölf individuelle Grundrisse; ausgearbeitete frühe Winteraufgaben, Ski/Rodeln, Nikolaus und Eisbahn-Zugänge in allen zwölf Leveln |
 | Zauberwald, Sonnenküste, Herbstlichter | Nicht enthalten | Je zwölf individuelle Labyrinthe und Fußtunnel; Geschichten und besondere Aufgaben noch in Arbeit |
 | Tierfunktionen | Die Gartenwege-Auftritte der fertigen Ausgabe | Gemeinsame Grundlage für Geister, Hund, Maus, Igel, Eichhörnchen und Krähe |
-| Darstellung | Drei Kameraperspektiven der veröffentlichten Ausgabe | Neue Landschaften, Tiergrafiken und überarbeitetes Katzenmodell |
+| Darstellung | Drei Kameraperspektiven der veröffentlichten Ausgabe | Speedy und Micky als eigene 3D-Modelle, gemeinsame Testläufe, überarbeitete Schlittschuhe und kompaktere Anzeigen in der Draufsicht |
 | Adventsgeschenke | Nicht enthalten | Testbarer Kalender mit 24 Paketen, Leckerlis, Spielzeug und versetzbarem Katzenbaum |
 
-## Einblick in die Testversion
+## Aktuelle Bilder und Tests am 13. Dezember 2026
 
-Die Bilder sind echte Aufnahmen aus isolierten Tests vom 7. Dezember. Sie zeigen Entwicklungsfunktionen einschließlich Testanzeigen, **nicht den Inhalt des Gartenwege-Downloads 1.0.0.0**.
+[Galerie mit fünf Welten und drei Kameras](GALERIE.md) · [Entwicklungstagebuch](TAGEBUCH.md)
 
-### Sommergarten
-
-![Sommergarten mit Katze, Wegen, Blumen und Sammelgegenständen – Entwicklungsstand](bilder/entwicklung-sommergarten.png)
-
-Ein zusätzlicher Gartenbereich mit Rückweg in das jeweilige Labyrinth. Seine kleine Sternensammlung ist freiwillig.
-
-### Winter-Eisbahn
-
-![Winterliche Eisbahn mit Adventsgeschenken, Sternen und verschneiter Landschaft – Entwicklungsstand](bilder/entwicklung-eisbahn.png)
-
-Die Eisbahn ergänzt das Winterlabyrinth. Schlittschuhe, Rutschen, Tierbegegnungen und die Sternensammlung sind dort eingebunden. Kalenderbedienung und Anzeigen auf Testbildern können von späteren Fassungen abweichen.
+Der Neubau aus den gesicherten Quellen und gezielte Prüfungen von Start, Steuerung und Katzendarstellung waren erfolgreich. Eine neue Gesamtprüfung steht aus. Die bisherige Spielerausgabe bleibt unverändert.
 
 ## Prüfung und nächste Schritte
 
@@ -38,3 +28,4 @@ Die offenen Befunde betreffen unter anderem Welt-/Levelzuordnung, Vorrang gespei
 Bildwirkung, Spielgefühl für Kinder und Leistung auf älteren PCs bleiben zusätzlich praktisch zu beurteilen. Die übrigen Welten werden erst dann als fertige Spielerinhalte bereitgestellt, wenn ihre Ausarbeitung und Prüfung abgeschlossen sind. Ein Veröffentlichungstermin ist noch nicht festgelegt.
 
 [Spielzugang anfragen](SPIELZUGANG.md) · [Änderungen](AENDERUNGEN.md)
+

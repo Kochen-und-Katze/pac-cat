@@ -2,12 +2,26 @@
 
 # Mit Speedy und Micky unterwegs
 
-**Einblicke in die Entwicklung vom 13. Dezember 2026.** Klick auf ein Bild für die große Ansicht. Die neuen Katzen, Zusatzbereiche und weiteren Welten sind eine Vorschau. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+**Einblicke in die Entwicklung vom 14. Dezember 2026.** Klick auf ein Bild für die große Ansicht. Die neuen Katzen, Zusatzbereiche und weiteren Welten sind eine Vorschau. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
 
 | Speedy im Porträt | Micky im Porträt |
 |:---:|:---:|
 | [![Speedy im Porträt](bilder/speedy.png)](bilder/speedy.png) | [![Micky im Porträt](bilder/micky.png)](bilder/micky.png) |
 | Achte auf die Ringe am Schwanz. | Erkennst du den schwarzen Fleck am Auge? |
+
+## Erste Pfoten · Zwei Augenblicke aus dem Einleitungsfilm
+
+| Noch fünf Minuten, Micky … | Speedy streckt die Pfoten aus. |
+|:---:|:---:|
+| [![Speedy ist schon wach, Micky schläft noch](bilder/erste-pfoten-1.png)](bilder/erste-pfoten-1.png) | [![Speedy streckt sich neben der schlafenden Micky](bilder/erste-pfoten-2.png)](bilder/erste-pfoten-2.png) |
+
+Beide Bilder stammen aus der privaten Testfassung. Der neue Ausschnitt lässt Platz für Mickys Gesicht und beide Ohren.
+
+## Findest du den Weg am oberen Rand?
+
+[![Gartenwege, Level 1 mit freier oberer Route und schmalen Anzeigen](bilder/gartenwege-01.png)](bilder/gartenwege-01.png)
+
+Starte beim Kratzbaum oben rechts und folge den Leckerlis nach links. Wo würdest du abbiegen, wenn der Hund von links kommt?
 
 ## Vom Sommergarten auf die Eisbahn
 
@@ -28,7 +42,7 @@
 
 ## Fünf Welten aus der Vogelperspektive
 
-Jeweils das erste Labyrinth der Testfassung. In Gartenwege und Winterzauber führen die grünen Tore in die Zusatzbereiche.
+Frühere Aufnahmen vom 13. Dezember, jeweils aus dem ersten Level. In Gartenwege und Winterzauber führen die grünen Tore in die Zusatzbereiche.
 
 | Gartenwege | Winterzauber |
 |:---:|:---:|

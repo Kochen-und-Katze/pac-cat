@@ -16,7 +16,15 @@ Die bisherige Spielerausgabe **Gartenwege 1.0.0.0** umfasst zwölf Level mit Ein
 
 Michael entscheidet persönlich über jede Anfrage. Hier gibt es keinen öffentlichen Spieldownload. Bitte schickt persönliche Angaben nur per E-Mail.
 
-## Aus der Entwicklung · Speedy und Micky
+## Aus der Entwicklung · Noch fünf Minuten, Micky …
+
+[![Speedy schaut auf, während Micky noch auf der Decke schläft](bilder/erste-pfoten-1.png)](GALERIE.md)
+
+Wer ist zuerst am Gartentor? Im Einleitungsfilm zu **Erste Pfoten** lassen sich die beiden noch Zeit. Im Labyrinth zählt dann jede Abzweigung. In der privaten Testfassung haben wir Wege am Rand geöffnet, damit die Katzen bei einer Verfolgung um die Hecke schlüpfen können.
+
+[Zum zweiten Filmbild und zum neuen Gartenplan](GALERIE.md) · [Wie wir die Wege getestet haben](TAGEBUCH.md)
+
+## Speedy und Micky
 
 | Speedy | Micky |
 |:---:|:---:|

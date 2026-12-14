@@ -1,6 +1,6 @@
 # Was bereits spielbar ist und woran wir arbeiten
 
-Entwicklungsstand: **13. Dezember 2026**; Zugangshinweis aktualisiert am **10. Dezember 2026**.
+Entwicklungsstand: **14. Dezember 2026**; Zugangshinweis aktualisiert am **10. Dezember 2026**.
 
 **Spielzugang nur nach persönlicher Freigabe:** [Per E-Mail anfragen](SPIELZUGANG.md). Die folgenden Bereiche sind bewusst unterschieden, damit die Bilder keine falschen Erwartungen an den Download wecken.
 
@@ -10,10 +10,14 @@ Entwicklungsstand: **13. Dezember 2026**; Zugangshinweis aktualisiert am **10. D
 | Winterzauber | Nicht enthalten | Zwölf individuelle Grundrisse; ausgearbeitete frühe Winteraufgaben, Ski/Rodeln, Nikolaus und Eisbahn-Zugänge in allen zwölf Leveln |
 | Zauberwald, Sonnenküste, Herbstlichter | Nicht enthalten | Je zwölf individuelle Labyrinthe und Fußtunnel; Geschichten und besondere Aufgaben noch in Arbeit |
 | Tierfunktionen | Die Gartenwege-Auftritte der fertigen Ausgabe | Gemeinsame Grundlage für Geister, Hund, Maus, Igel, Eichhörnchen und Krähe |
-| Darstellung | Drei Kameraperspektiven der veröffentlichten Ausgabe | Speedy und Micky als eigene 3D-Modelle, gemeinsame Testläufe, überarbeitete Schlittschuhe und kompaktere Anzeigen in der Draufsicht |
+| Darstellung | Drei Kameraperspektiven der veröffentlichten Ausgabe | Speedy und Micky als eigene 3D-Modelle, gemeinsame Testläufe, überarbeitete Schlittschuhe und kompakte Anzeigen in den Spielansichten |
 | Adventsgeschenke | Nicht enthalten | Testbarer Kalender mit 24 Paketen, Leckerlis, Spielzeug und versetzbarem Katzenbaum |
 
-## Aktuelle Bilder und Tests am 13. Dezember 2026
+## Aktuelle Bilder und Tests am 14. Dezember 2026
+
+Die Testfassung enthält überarbeitete Einleitungen, den Abschlussfilm, sechs Musikstücke für die Filme, blühende Hecken in der 3D-Gartenansicht und einheitliche Anzeigen in den Zusatzbereichen. Speedy und Micky können näher an Zäunen und Beeten entlanglaufen.
+
+Die Außenwege wurden in 24 Labyrinthen geprüft. Im ersten Winterlevel funktionierte der Wechsel zur Eisbahn und zurück im gezielten Test. Der gemeldete Speicherfehler bleibt unter Beobachtung.
 
 [Galerie mit fünf Welten und drei Kameras](GALERIE.md) · [Entwicklungstagebuch](TAGEBUCH.md)
 

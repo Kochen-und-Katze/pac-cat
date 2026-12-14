@@ -1,3 +1,7 @@
+# 14. Dezember 2026 – Vom Aufwachen bis zum Gartentor
+
+Die [Galerie](GALERIE.md) zeigt zwei Bilder aus „Erste Pfoten“ und einen aktuellen Gartenplan. Im [Tagebuch](TAGEBUCH.md) geht es um neue Durchgänge, die Musik und die Tests auf der Eisbahn. Die Spielerausgabe bleibt unverändert.
+
 # 13. Dezember 2026 – Neue Projektvorstellung
 
 [Porträts, drei Kameraperspektiven und fünf Labyrinthe](GALERIE.md) sowie das [Entwicklungstagebuch](TAGEBUCH.md) ergänzen die Startseite. Die Spielerausgabe und die persönliche Freigabe bleiben unverändert.

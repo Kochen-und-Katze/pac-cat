@@ -2,6 +2,22 @@
 
 # Hinter den Kulissen von Pac Cat
 
+## 14. Dezember 2026 · Ein Ausweg für Speedy
+
+Oben am Spielfeldrand läuft Speedy vor dem Hund davon. Noch ein paar Schritte, dann endet der Weg an einer Hecke. Umdrehen? Genau da kommt der Hund her.
+
+In der Testfassung haben wir die Hecken an den Außenwegen gekürzt und innen zusätzliche Durchgänge geöffnet. Für jedes der zwölf Garten- und zwölf Winterlabyrinthe haben wir geprüft, ob eine Katze an allen vier Seiten entlanglaufen kann. Die Plätze der Sammelobjekte haben wir danach mit der lokalen Testfassung verglichen.
+
+[![Gartenwege mit freiem Weg am oberen Rand](bilder/gartenwege-01.png)](bilder/gartenwege-01.png)
+
+### Micky braucht mehr Platz
+
+Im ersten Film fiel uns etwas ganz anderes auf. Speedy war gut zu sehen, von Micky blieb am unteren Bildrand kaum mehr als ein Ohr. Jetzt sieht man in den [beiden ersten Einstellungen](GALERIE.md) auch, wie gemütlich sie noch schläft.
+
+Die kurzen Filme haben eigene Musik bekommen. Im Garten blühen Rosen an den Hecken, und die schmalen Anzeigen begleiten die Katzen bis auf die Eisbahn. Dort beobachten wir weiter einen Speicherfehler. Ein erfolgreicher Wechsel zurück ins Labyrinth reicht für eine Entwarnung noch nicht aus.
+
+Diese Änderungen gehören zur privaten Testfassung. Für [Gartenwege 1.0.0.0](SPIELZUGANG.md) gilt weiterhin die persönliche Freigabe durch Michael.
+
 ## 13. Dezember 2026 · Woran erkennt man eine Katze von hinten?
 
 In der Verfolgerkamera sieht man von Speedys grünen Augen herzlich wenig. Was bleibt, sind die Ohren, der gestreifte Rücken und die Bewegung der Schwanzspitze. Genau da fiel uns ein Knick auf. Jetzt zieht sich der Schwanz in einem weicheren Bogen nach oben.

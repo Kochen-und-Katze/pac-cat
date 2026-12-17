@@ -1,6 +1,10 @@
 # Was bereits spielbar ist und woran wir arbeiten
 
-Entwicklungsstand: **14. Dezember 2026**; Zugangshinweis aktualisiert am **10. Dezember 2026**.
+**Stand vom 17. Dezember 2026**
+
+In allen zwölf Winterlabyrinthen gibt es in der Testfassung einen Zugang zur Eisbahn und passende Schlittschuhe. Die Ski- und Rodelstrecken bleiben erhalten. **Nikolaustag** startet direkt mit dem Film. In Level 6 kommen die Kranzsuche und das Eisstockschießen mit Drall hinzu. In Level 7 helfen die Katzen beim Schneemannbau.
+
+[Winterbilder](GALERIE.md#winterzauber) · [Was wir getestet haben](TAGEBUCH.md)
 
 **Spielzugang nur nach persönlicher Freigabe:** [Per E-Mail anfragen](SPIELZUGANG.md). Die folgenden Bereiche sind bewusst unterschieden, damit die Bilder keine falschen Erwartungen an den Download wecken.
 

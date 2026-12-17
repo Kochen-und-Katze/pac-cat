@@ -1,3 +1,7 @@
+# 17. Dezember 2026 – Winterzauber auf der Eisbahn
+
+Neue [Filmbilder und Schneemannparade](GALERIE.md#winterzauber) sowie ein [Tagebucheintrag](TAGEBUCH.md) zur Kranzsuche und zum Schneemannbau. Die Spielerausgabe und der persönliche Zugang bleiben unverändert.
+
 # 14. Dezember 2026 – Vom Aufwachen bis zum Gartentor
 
 Die [Galerie](GALERIE.md) zeigt zwei Bilder aus „Erste Pfoten“ und einen aktuellen Gartenplan. Im [Tagebuch](TAGEBUCH.md) geht es um neue Durchgänge, die Musik und die Tests auf der Eisbahn. Die Spielerausgabe bleibt unverändert.

@@ -16,6 +16,16 @@ Die bisherige Spielerausgabe **Gartenwege 1.0.0.0** umfasst zwölf Level mit Ein
 
 Michael entscheidet persönlich über jede Anfrage. Hier gibt es keinen öffentlichen Spieldownload. Bitte schickt persönliche Angaben nur per E-Mail.
 
+## Winterzauber · Wer bremst hier eigentlich?
+
+[![Speedy rutscht auf dem Eis aus, während Micky schon einen Adventskranz im Arm hält.](bilder/winter-rutschpartie.png)](GALERIE.md#winterzauber)
+
+Micky hat schon einen Kranz. Speedy hat alle vier Pfoten in der Luft. Auf der Eisbahn warten zwölf Adventskränze auf die beiden. Im nächsten Abenteuer brauchen die Katzenkinder ihre Hilfe beim Schneemannbauen.
+
+**Vorschau aus der privaten Testfassung.** Winterzauber gehört noch nicht zur Spielerausgabe Gartenwege.
+
+[Zur Schneemannparade](GALERIE.md#winterzauber) · [Warum vier Schneemänner genügen](TAGEBUCH.md)
+
 ## Aus der Entwicklung · Noch fünf Minuten, Micky …
 
 [![Speedy schaut auf, während Micky noch auf der Decke schläft](bilder/erste-pfoten-1.png)](GALERIE.md)

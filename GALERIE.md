@@ -2,7 +2,27 @@
 
 # Mit Speedy und Micky unterwegs
 
-**Einblicke in die Entwicklung vom 14. Dezember 2026.** Klick auf ein Bild für die große Ansicht. Die neuen Katzen, Zusatzbereiche und weiteren Welten sind eine Vorschau. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+**Einblicke vom 17. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+
+## Winterzauber
+
+### Level 6 · Auf der Jagd nach den Adventskränzen
+
+| Auf die Kufen, fertig, los! | Wer hat den ersten Kranz? |
+|:---:|:---:|
+| [![Speedy und Micky sausen an den Lichtern des Winterdorfs vorbei.](bilder/winter-wettlauf.png)](bilder/winter-wettlauf.png) | [![Speedy verliert das Gleichgewicht. Micky lacht und hält einen Kranz.](bilder/winter-rutschpartie.png)](bilder/winter-rutschpartie.png) |
+
+Zwei Szenen aus dem Einleitungsfilm. Im Spiel zählen zwölf Kränze. Wer zwischendurch ins Labyrinth zurückkehrt, behält die gesammelten Kränze im laufenden Versuch.
+
+### Level 7 · Wir bauen Schneemänner!
+
+[![Sechs Schneemänner mit Zylinder, Besen, Fäustlingen, Buch, Herz und Laterne.](bilder/schneemannparade.png)](bilder/schneemannparade.png)
+
+Mit jeder Filmszene kommt ein Schneemann dazu. Findest du den mit dem Pfotenabdruck auf dem Buch? Auf der Eisbahn reichen vier für die Aufgabe. Die letzten beiden bringen Bonuspunkte.
+
+[Zum Entwicklungstagebuch](TAGEBUCH.md) · [Zugang zu Gartenwege anfragen](SPIELZUGANG.md)
+
+## Die beiden Hauptfiguren
 
 | Speedy im Porträt | Micky im Porträt |
 |:---:|:---:|

@@ -1,4 +1,4 @@
-> Diese Herkunftsangaben bleiben erhalten. Die nur nach persönlicher Freigabe bereitgestellten Gartenwege-Pakete 1.0.0.0 entsprechen unverändert der bisherigen privaten Spielerausgabe. Die [Entwicklungsbilder](ENTWICKLUNG.md) sind Aufnahmen des eigenen Spiels aus isolierten Tests; sie enthalten keine privaten Desktop-Inhalte. Die Angaben zu alten Preview-Testtönen unten sind historisch.
+> Diese Herkunftsangaben bleiben erhalten. Die nur nach persönlicher Freigabe bereitgestellten Gartenwege-Pakete 1.0.0.0 entsprechen unverändert der bisherigen privaten Spielerausgabe. Die [Galerie](GALERIE.md) enthält eigene Spielaufnahmen und Illustrationen aus den Winterfilmen. Die Szenen der Kranzjagd und die Schneemannparade stammen aus den für Pac Cat mit ChatGPT erstellten Vorlagen. Die Angaben zu alten Preview-Testtönen unten sind historisch.
 
 # Quellen und Nutzungsrechte
 

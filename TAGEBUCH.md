@@ -2,6 +2,24 @@
 
 # Hinter den Kulissen von Pac Cat
 
+## 17. Dezember 2026 · Warum vier Schneemänner genügen
+
+Speedy entdeckt zwei Schneeschieber. Ein Katzenkind winkt. Dazwischen liegt eine ganze Eisbahn voller Schnee. Ob Kinder von selbst darauf kommen, wie sie den Kleinen helfen können? Im Film zu Level 7 lassen wir die Bilder erzählen. Die Texttafeln und die Anweisungen unter den Szenen haben wir dafür herausgenommen.
+
+Beim Fahren wächst der Schnee vor dem Schieber. Am Bauplatz entstehen erst zwei Kugeln, dann bekommt der Schneemann sein Gesicht. Mit vier Schneemännern ist die Bauaufgabe erfüllt. Wer lieber alle sechs entdecken möchte, bekommt für die beiden letzten je 350 Bonuspunkte. So können Kinder selbst entscheiden, wann sie nach den übrigen Aufgaben zum Ziel zurückkehren.
+
+[Alle sechs Schneemänner ansehen](GALERIE.md#winterzauber)
+
+### Eine Runde über die Eisbahn
+
+In Level 6 kann man seitlich immer weiterfahren. Dabei taucht derselbe Kranz irgendwann wieder vor der Katze auf. Wie verhindern wir, dass Speedy zwölfmal denselben einsammelt? Jeder Kranz hat seinen eigenen Platz. Sobald ihn eine Katze berührt, verschwindet er auch auf der nächsten Runde. Jeder Fund bringt 100 Punkte.
+
+Auch auf der Eisstockbahn lohnt sich genaues Hinsehen. Ein Schuss mit Drall kann gleich mehrere Ziele abräumen. Für einen Strike gibt es einen Zuschlag.
+
+Wir haben beide Katzen in der Vogelperspektive, der Verfolgeransicht und aus Katzenaugen getestet. Bei der Rückkehr zur Eisbahn blieben die gesammelten Kränze und die gebauten Schneemänner erhalten. Eine komplette Spielrunde mit allen Gegnern steht noch aus.
+
+Die Bilder zeigen die private Entwicklung. Die verfügbare Spielerausgabe bleibt [Gartenwege](SPIELZUGANG.md).
+
 ## 14. Dezember 2026 · Ein Ausweg für Speedy
 
 Oben am Spielfeldrand läuft Speedy vor dem Hund davon. Noch ein paar Schritte, dann endet der Weg an einer Hecke. Umdrehen? Genau da kommt der Hund her.

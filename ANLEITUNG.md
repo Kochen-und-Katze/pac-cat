@@ -10,7 +10,7 @@ Nach Erhalt deiner freigegebenen Ausgabe:
 2. **ZIP:** Rechtsklick → **Alle extrahieren**. Im entpackten Ordner **Pac-Cat.exe** doppelklicken.
 3. **USB:** Das USB-ZIP entpacken und den gesamten Spielordner auf den Stick kopieren. Dort **Pac-Cat.exe** starten. Alle fünf Dateien zusammenlassen.
 
-Benötigt werden Windows 10/11 und .NET Framework 4.8 oder 4.8.1. Das Setup meldet eine fehlende Laufzeit, lädt sie aber nicht automatisch nach. Ein modernes .NET-SDK ersetzt das .NET Framework nicht. Spiel und Setup sind unsigniert; Windows kann deshalb Warnungen anzeigen.
+Gartenwege benötigt .NET Framework 4.8 oder 4.8.1. Den aktuellen Prüfstand für Windows 10 und 11 findest du unter [Systemvoraussetzungen](SYSTEMVORAUSSETZUNGEN.md). Das Setup meldet eine fehlende Laufzeit, lädt sie aber nicht automatisch nach. Ein modernes .NET-SDK ersetzt das .NET Framework nicht. Spiel und Setup sind unsigniert; Windows kann deshalb Warnungen anzeigen.
 
 ## Im Spiel
 

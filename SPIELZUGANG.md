@@ -8,6 +8,8 @@
 
 Es gibt keine automatische Genehmigung und keinen allgemein gültigen Downloadlink. Bitte Anfragen nicht öffentlich mit persönlichen Daten in GitHub-Issues stellen.
 
+[Läuft das Spiel auf meinem Windows-PC?](SYSTEMVORAUSSETZUNGEN.md)
+
 ## Welche Ausgabe kann ich anfragen?
 
 **Pac Cat 1 – Gartenwege 1.0.0.0** enthält zwölf fertige Gartenwege-Level, Einleitungsfilme und Abschlussfilm. Windows-Setup und portable Pakete sind vorbereitet. Die endgültige Weitergabe erfolgt erst nach Freigabe.

@@ -1,6 +1,6 @@
 [![Pac Cat – Speedy und Micky auf vier Pfoten durchs Labyrinth](bilder/pac-cat.png)](GALERIE.md)
 
-**[Bildergalerie](GALERIE.md) · [Entwicklungstagebuch](TAGEBUCH.md) · [Spielzugang anfragen](SPIELZUGANG.md)**
+**[Bildergalerie](GALERIE.md) · [Entwicklungstagebuch](TAGEBUCH.md) · [Systemvoraussetzungen](SYSTEMVORAUSSETZUNGEN.md) · [Spielzugang anfragen](SPIELZUGANG.md)**
 
 # Wohin führen die nächsten Pfotenspuren?
 
@@ -50,7 +50,9 @@ Die Porträts zeigen die neuen 3D-Modelle. Im Sommergarten und auf der Eisbahn k
 <details>
 <summary>Windows, Installation und Spielstände</summary>
 
-Für Windows 10 oder 11 mit .NET Framework 4.8 oder 4.8.1. Nach Freigabe sind Setup und portable Fassung möglich. Das Spiel läuft mit installierter Laufzeit offline. Spielstände bleiben im Windows-Benutzerprofil. Spiel und Setup sind noch unsigniert. Der unabhängige Test auf einem zweiten PC steht aus.
+Gartenwege wurde unter Windows 10 technisch geprüft. Für Windows 11 erwarten wir Kompatibilität, der Praxistest steht noch aus. [Welches Windows brauche ich?](SYSTEMVORAUSSETZUNGEN.md)
+
+Nach Freigabe sind Setup und portable Fassung möglich. Das Spiel läuft mit installierter Laufzeit offline. Spielstände bleiben im Windows-Benutzerprofil. Spiel und Setup sind unsigniert.
 
 [Spielanleitung](ANLEITUNG.md) · [Goldene Knochen](GOLDENE-KNOCHEN.md)
 

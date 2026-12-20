@@ -2,9 +2,22 @@
 
 # Mit Speedy und Micky unterwegs
 
-**Einblicke vom 17. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+**Einblicke vom 20. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
 
 ## Winterzauber
+
+Diese Bilder stammen aus der privaten Testfassung. Die Spielerausgabe enthält Gartenwege.
+
+### Level 11 · Wir bauen unser Weihnachtsspielzeug!
+
+[![Vier Katzenkinder hinter dem rot-weißen Propellerflugzeug, der Prinzessin, dem Segelboot und dem winkenden Roboter.](bilder/basteltisch.jpg)](bilder/basteltisch.jpg)
+
+Jede farbige Pfote gehört zu einem Platz. Du kannst erst ein Spielzeug fertigbauen oder reihum allen vier Katzenkindern helfen.
+
+| Level 10 · Wir bringen den Winter zum Leuchten! | Level 12 · Heiligabend im Katzendorf |
+|:---:|:---:|
+| [![Speedy vor den beleuchteten Girlanden auf der Eisbahn.](bilder/lichterfest.jpg)](bilder/lichterfest.jpg) | [![Geschmückter Weihnachtsbaum vor dem Kamin aus Katzenaugenhöhe.](bilder/weihnachtsstube.jpg)](bilder/weihnachtsstube.jpg) |
+| Welche beiden Stämme tragen dieselbe Zahl? | Entdeckst du die Kerzen und die Plätzchen aus den früheren Abenteuern? |
 
 ### Level 6 · Auf der Jagd nach den Adventskränzen
 

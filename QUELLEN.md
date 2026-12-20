@@ -39,3 +39,7 @@ Es wurden dafür keine zusätzlichen fremden Bildvorlagen aus dem Internet über
 ## Projektbilder vom 13. Dezember 2026
 
 Titelbild und Porträts wurden mit den 3D-Modellen von Pac Cat für diese Präsentation gerendert. Die Galerie zeigt außerdem Aufnahmen aus isolierten Spieltests, in den 3D-Ansichten ohne Testhinweise.
+
+## Projektbilder vom 20. Dezember 2026
+
+Die Bilder vom Basteltisch, von den Lichtergirlanden und aus der Weihnachtsstube stammen aus der lokalen Pac-Cat-Testfassung. Sie zeigen die Spielansicht ohne Menüleisten.

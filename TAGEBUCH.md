@@ -2,6 +2,20 @@
 
 # Hinter den Kulissen von Pac Cat
 
+## 20. Dezember 2026 · Vier kleine Baumeister
+
+Auf der Eisbahn liegt ein Propeller. Wer ihn zur roten Pfote in der Werkstatt bringt, hilft beim Flugzeug. Aber was passiert, wenn unterwegs noch eine Krone auftaucht? Die darf gleich mit. Jedes Spielzeug hat seinen eigenen Platz und bleibt dort stehen, bis die nächsten Teile eintreffen.
+
+Beim Test fehlte plötzlich das Flugzeug. Die Punkte stimmten, aber auch das erste Katzenkind war verschwunden. Beim Neuzeichnen räumte die Anzeige für das Kerzenregal versehentlich den Bastelplatz mit ab. Jetzt sind die Anzeigen getrennt. Wir haben anschließend auch alle sieben Kerzen aus Level 8 noch einmal gegossen.
+
+[![Die Katzenfamilie am fertigen Basteltisch](bilder/basteltisch.jpg)](GALERIE.md#winterzauber)
+
+### Vom ersten Licht bis zum Weihnachtsabend
+
+Beim Kerzengießen und Plätzchenbacken übernehmen die erwachsenen Katzen die heißen und gefährlichen Handgriffe. Auf der Eisbahn in Level 10 ist Geduld gefragt. Erst nach fünf Sekunden steigt die Katze vom Stamm und er richtet sich auf. Zwischen zwei passenden Stämmen erscheint die Girlande, sobald die Katze ihre Lichterkette am Fuß ablegt.
+
+An Heiligabend schmückt die Familie die Tanne zunächst draußen. Für den Umzug tragen die Kleinen den Schmuck ins Haus. Speedy und Micky kümmern sich um den Baum. Was im letzten Geschenk steckt, bleibt hier noch ein Geheimnis.
+
 ## 17. Dezember 2026 · Warum vier Schneemänner genügen
 
 Speedy entdeckt zwei Schneeschieber. Ein Katzenkind winkt. Dazwischen liegt eine ganze Eisbahn voller Schnee. Ob Kinder von selbst darauf kommen, wie sie den Kleinen helfen können? Im Film zu Level 7 lassen wir die Bilder erzählen. Die Texttafeln und die Anweisungen unter den Szenen haben wir dafür herausgenommen.

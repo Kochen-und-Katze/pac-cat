@@ -1,8 +1,12 @@
 # Was bereits spielbar ist und woran wir arbeiten
 
-**Stand vom 17. Dezember 2026**
+**Stand vom 20. Dezember 2026**
 
 In allen zwölf Winterlabyrinthen gibt es in der Testfassung einen Zugang zur Eisbahn und passende Schlittschuhe. Die Ski- und Rodelstrecken bleiben erhalten. **Nikolaustag** startet direkt mit dem Film. In Level 6 kommen die Kranzsuche und das Eisstockschießen mit Drall hinzu. In Level 7 helfen die Katzen beim Schneemannbau.
+
+In den Leveln 8 bis 12 gießt die Familie Kerzen, backt Plätzchen, beleuchtet die Eisbahn, baut vier Spielzeuge und schmückt den Weihnachtsbaum. Der Abschlussfilm gibt einen ersten Ausblick auf die Zauberwelt.
+
+Für den Modellbau wurden Speedy und Micky in allen drei Kameraansichten automatisiert geprüft. Dazu gehörten die Zuordnung der Teile, der Wechsel zwischen Eisbahn und Werkstatt und der Levelabschluss. Ein vollständiger manueller Durchlauf der Winterwelt steht noch aus.
 
 [Winterbilder](GALERIE.md#winterzauber) · [Was wir getestet haben](TAGEBUCH.md)
 
@@ -11,7 +15,7 @@ In allen zwölf Winterlabyrinthen gibt es in der Testfassung einen Zugang zur Ei
 | Bereich | Gartenwege 1.0.0.0 nach Freigabe | Private Testfassung |
 | --- | --- | --- |
 | Gartenwege | Zwölf fertige Level mit Einleitungs- und Abschlussfilm | Zusätzlich Sommergarten-Zugänge in allen zwölf Leveln |
-| Winterzauber | Nicht enthalten | Zwölf individuelle Grundrisse; ausgearbeitete frühe Winteraufgaben, Ski/Rodeln, Nikolaus und Eisbahn-Zugänge in allen zwölf Leveln |
+| Winterzauber | Nicht enthalten | Zwölf Level mit Eisbahn, Winteraufgaben und Filmen bis zum Heiligabend im Katzendorf |
 | Zauberwald, Sonnenküste, Herbstlichter | Nicht enthalten | Je zwölf individuelle Labyrinthe und Fußtunnel; Geschichten und besondere Aufgaben noch in Arbeit |
 | Tierfunktionen | Die Gartenwege-Auftritte der fertigen Ausgabe | Gemeinsame Grundlage für Geister, Hund, Maus, Igel, Eichhörnchen und Krähe |
 | Darstellung | Drei Kameraperspektiven der veröffentlichten Ausgabe | Speedy und Micky als eigene 3D-Modelle, gemeinsame Testläufe, überarbeitete Schlittschuhe und kompakte Anzeigen in den Spielansichten |

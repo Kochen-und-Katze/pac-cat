@@ -1,3 +1,11 @@
+# 21. Dezember 2026 – Das geheimnisvolle Zauberbuch
+
+Vier [neue Spielbilder](GALERIE.md#zauberwelt) zeigen den Zauberwald, die Küche, die Stube und eine Buchseite. Im [Entwicklungsstand](ENTWICKLUNG.md#zauberwelt) stellen wir die ersten vier Abenteuer, den bewussten Einstieg in die Fußtunnel, die Zusatzleben und den Aufgabenwechsel auf der Eisbahn vor. Die Spielerausgabe und der persönliche Zugang bleiben unverändert.
+
+# 20. Dezember 2026 – Von der Kerze bis zum Weihnachtsbaum
+
+Die [Wintergalerie](GALERIE.md#winterzauber) und das [Tagebuch](TAGEBUCH.md) zeigen die Arbeit an den Spielzeugen. Der Entwicklungsstand umfasst nun auch die Winterabenteuer bis Heiligabend.
+
 # 17. Dezember 2026 – Winterzauber auf der Eisbahn
 
 Neue [Filmbilder und Schneemannparade](GALERIE.md#winterzauber) sowie ein [Tagebucheintrag](TAGEBUCH.md) zur Kranzsuche und zum Schneemannbau. Die Spielerausgabe und der persönliche Zugang bleiben unverändert.

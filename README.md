@@ -16,6 +16,16 @@ Die bisherige Spielerausgabe **Gartenwege 1.0.0.0** umfasst zwölf Level mit Ein
 
 Michael entscheidet persönlich über jede Anfrage. Hier gibt es keinen öffentlichen Spieldownload. Bitte schickt persönliche Angaben nur per E-Mail.
 
+## Zauberwelt · Was flüstert das Eichhörnchen?
+
+[![Speedy steht in der Zauberstube vor einem leuchtenden Buch auf einem Lesepult.](bilder/zauber-stube.jpg)](GALERIE.md#zauberwelt)
+
+Fünf Zauberstäbe liegen im Labyrinth versteckt. Jeder öffnet eine Seite des großen Buchs. Auf der zweiten Seite wartet ein Eichhörnchen. Was würde es dir wohl erzählen, wenn du seine Sprache verstehen könntest?
+
+**Vorschau aus der privaten Testfassung.** Die Zauberwelt gehört noch nicht zur Spielerausgabe Gartenwege.
+
+[Mit Speedy durch den Zauberwald](GALERIE.md#zauberwelt) · [Die zweite Seite aufschlagen](bilder/zauber-buch.jpg) · [Wie wir das Buch getestet haben](TAGEBUCH.md)
+
 ## Winterzauber · Was fehlt dem Flugzeug?
 
 [![Speedy, Micky und vier Katzenkinder zeigen ihre fertigen Spielzeuge am Basteltisch.](bilder/basteltisch.jpg)](GALERIE.md#winterzauber)

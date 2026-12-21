@@ -2,7 +2,35 @@
 
 # Mit Speedy und Micky unterwegs
 
-**Einblicke vom 20. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+**Einblicke vom 21. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+
+## Zauberwelt
+
+Vier Aufnahmen aus der privaten Testfassung. Die ersten drei zeigen den begehbaren Wald und seine beiden Häuser aus Speedys Verfolgerperspektive.
+
+### Zwischen den Leuchtpilzen
+
+[![Speedy läuft zwischen zwei Katzenkindern auf die beleuchtete Tür der Zauberküche zu.](bilder/zauber-wald.jpg)](bilder/zauber-wald.jpg)
+
+Die weißen Lichtpunkte führen zur Küche. Links hinter dem Baum geht es zur Zauberstube. Wer an den Häusern vorbeiläuft, kann den Wald immer weiter erkunden.
+
+### Ein Kessel für fünf Zutaten
+
+[![Speedy am großen Kessel zwischen den Regalen der Zauberküche.](bilder/zauber-kueche.jpg)](bilder/zauber-kueche.jpg)
+
+Petersilie, Pilz, Blüte, Beeren und ein Kristall gehören in den Kessel. Die Katzenkinder helfen beim Transport. Erkennst du draußen an ihren Farben, wer die blauen Beeren nimmt?
+
+### Das geheimnisvolle Zauberbuch
+
+[![Aufgeschlagenes Zauberbuch zwischen Bücherregalen, Kristallen und warmen Lichtern.](bilder/zauber-stube.jpg)](bilder/zauber-stube.jpg)
+
+Ab Level 4 ist die Zauberstube geöffnet. Auf dem Teppich zeigt eine goldene Pfote, wo Speedy das Buch lesen kann.
+
+[![Auf Seite zwei begegnet Micky einem Eichhörnchen. Zwei Seiten sind geöffnet, drei Stäbe sind übrig.](bilder/zauber-buch.jpg)](bilder/zauber-buch.jpg)
+
+Zwei Seiten offen, drei Stäbe übrig. Du kannst jederzeit zurückblättern. Deine Stäbe brauchst du nur für die versiegelten Seiten.
+
+[Zum Entwicklungstagebuch](TAGEBUCH.md) · [Alle vier Aufgaben kennenlernen](ENTWICKLUNG.md#zauberwelt)
 
 ## Winterzauber
 
@@ -82,7 +110,7 @@ Frühere Aufnahmen vom 13. Dezember, jeweils aus dem ersten Level. In Gartenwege
 | [![Gartenwege](bilder/garden.png)](bilder/garden.png) | [![Winterzauber](bilder/winter.png)](bilder/winter.png) |
 | Wo führt der Weg zum Sommergarten hin? | Die blauen Eisflächen verändern, wie sich die Katze bewegt. |
 
-| Zauberwald | Sonnenküste |
+| Zauberwelt · früherer Labyrinthplan | Sonnenküste |
 |:---:|:---:|
 | [![Zauberwald](bilder/forest.png)](bilder/forest.png) | [![Sonnenküste](bilder/coast.png)](bilder/coast.png) |
 | Schau dir die Abzweigungen in der Mitte an. | Wie kommst du vom unteren Rand zum Katzenbaum? |

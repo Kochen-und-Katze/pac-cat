@@ -2,6 +2,16 @@
 
 # Hinter den Kulissen von Pac Cat
 
+## 21. Dezember 2026 · Wenn die Katze nur das Pult sieht
+
+In der Draufsicht war alles da. Der Teppich, die goldene Pfote und mittendrin das große Zauberbuch. Dann haben wir auf Katzenaugen umgeschaltet. Direkt vor dem Buch sah Speedy fast nur noch die violette Vorderseite des Pults.
+
+Jetzt hebt sich der Blick beim Näherkommen. So können auch die kleinen Katzen über die Kante schauen. [Hier siehst du die Stube und eine aufgeschlagene Seite.](GALERIE.md#zauberwelt)
+
+Wir haben Speedy und Micky jeweils in beiden Größen und mit allen drei Kameras geprüft. In allen zwölf Kombinationen ließen sich die Stäbe einsammeln, die Seiten öffnen und der Rückweg in den Wald finden. Für die automatisierten Tests haben wir die Katzen gezielt an die Prüfstellen gesetzt. Nach dem erneuten Laden des Testspielstands waren alle fünf Seiten noch da. Auch in Level 5 konnten wir sie lesen.
+
+Der automatische Start von Level 4 zeigte alle acht Tutorialbilder in rund 18 Sekunden. Ein vollständiger manueller Durchlauf mit allen Gegnern steht noch aus.
+
 ## 20. Dezember 2026 · Vier kleine Baumeister
 
 Auf der Eisbahn liegt ein Propeller. Wer ihn zur roten Pfote in der Werkstatt bringt, hilft beim Flugzeug. Aber was passiert, wenn unterwegs noch eine Krone auftaucht? Die darf gleich mit. Jedes Spielzeug hat seinen eigenen Platz und bleibt dort stehen, bis die nächsten Teile eintreffen.

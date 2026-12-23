@@ -4,6 +4,26 @@
 
 **Einblicke vom 23. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
 
+## Gartenhütte
+
+In der Testfassung kannst du in allen zwölf Gartenleveln die Gartenhütte besuchen. Hier begleiten wir Micky vom Labyrinth bis in die Stube.
+
+[![Micky schaut durch die Rosenhecken zur Gartenhütte](bilder/gartenhuette-heckenweg.png)](bilder/gartenhuette-heckenweg.png)
+
+**Der Weg zur Hütte.** Drücke im Seitengang **E**, sobald der Hinweis erscheint. Du kommst direkt auf die Terrasse. Läufst du einfach weiter, gelangst du auf die andere Seite des Labyrinths.
+
+[![Eine gestreifte Schaukel neben der offenen Tür](bilder/gartenhuette-terrasse.png)](bilder/gartenhuette-terrasse.png)
+
+**Ein Platz im Schatten.** Von der Schaukel aus siehst du schon die blaue Rutsche. Durch die Holztür geht es in die Stube.
+
+[![Rutsche und bunte Spielbögen im Sommergarten](bilder/gartenhuette-spielplatz.png)](bilder/gartenhuette-spielplatz.png)
+
+**Wer findet die Pfote?** Auf dem Spielplatz versteckt sich ein roter Pfotenabdruck.
+
+[![Bunte Bücher und zwei Körbe mit Pfoten im Regal](bilder/gartenhuette-stube.png)](bilder/gartenhuette-stube.png)
+
+**In der Stube.** Im Regal leuchtet ein Stern. In „Erste Pfoten“ erkennst du die zehn Goldsterne zum Einsammeln an ihren Zahlen.
+
 ## Gartenwege
 
 Drei Aufnahmen aus der privaten Testfassung. Die bisherige Spielerausgabe bleibt unverändert.
@@ -18,7 +38,7 @@ Der helle Ring zeigt dir die Katze. Findest du beide Pfeile am Rand?
 
 [![Durchblick am Seitenweg zwischen den Hecken aus der Katzenaugenperspektive](bilder/rosengarten-seitenweg.png)](bilder/rosengarten-seitenweg.png)
 
-Der Weg führt auf der anderen Seite des Labyrinths weiter. Schon vor dem Durchgang kannst du die nächsten Hecken sehen.
+Diese frühere Ansicht zeigt den Seitentunnel. Heute kannst du hier auch zur [Gartenhütte](#gartenhütte) abbiegen.
 
 ### Level 12
 

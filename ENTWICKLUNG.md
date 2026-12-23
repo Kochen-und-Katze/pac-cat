@@ -2,6 +2,14 @@
 
 **Stand vom 23. Dezember 2026**
 
+## Gartenhütte
+
+Die private Testfassung von Gartenwege hat in allen zwölf Leveln eine Gartenhütte. Im Sommergarten ist sie vom Steinweg aus sichtbar und aus beiden Richtungen erreichbar. Der Weg am Haus vorbei führt weiter durch den Garten. Im Labyrinth bringt dich **E** am Wegweiser direkt auf die Terrasse. Die Seitentunnel funktionieren weiterhin.
+
+In „Erste Pfoten“ bringen die zehn Goldsterne je 50 Punkte. Vier liegen im Labyrinth, drei im Sommergarten und drei in der Stube. Über dem Sofa kannst du mit **E** ein Familienfoto entdecken. Mit **Esc** oder **E** spielst du weiter. Das Foto ist freiwillig und hat keinen Einfluss auf Punkte oder Levelabschluss.
+
+[Zur Bildergalerie](GALERIE.md#gartenhütte)
+
 ## Zauberwelt
 
 Die private Testfassung hat zwölf Labyrinthe mit Zugang zum fortlaufenden Zauberwald. Die zwölf Abenteuer bauen aufeinander auf.

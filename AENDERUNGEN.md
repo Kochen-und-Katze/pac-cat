@@ -1,3 +1,7 @@
+# 23. Dezember 2026 – Die Gartenhütte
+
+Die [neue Galerie](GALERIE.md#gartenhütte) zeigt vier Aufnahmen aus der privaten Testfassung. Hinzugekommen sind die Gartenhütte mit Terrasse und Spielplatz, die Goldsternsuche in „Erste Pfoten“ und die Abkürzungen aus dem Labyrinth. Die verfügbare Spielerausgabe bleibt Gartenwege 1.0.0.0.
+
 # 23. Dezember 2026 – Gartenwege und Sternentor
 
 Die [Galerie](GALERIE.md#gartenwege) zeigt zwei Labyrinthe von oben und einen Seitenweg aus Katzenhöhe. Der [Entwicklungsstand](ENTWICKLUNG.md#zauberwelt) beschreibt die Zauberwelt bis Level 12. Beide Vorschauen stammen aus der privaten Entwicklung. Die verfügbare Spielerausgabe bleibt Gartenwege 1.0.0.0.

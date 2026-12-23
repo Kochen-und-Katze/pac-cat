@@ -16,6 +16,12 @@ Die bisherige Spielerausgabe **Gartenwege 1.0.0.0** umfasst zwölf Level mit Ein
 
 Michael entscheidet persönlich über jede Anfrage. Hier gibt es keinen öffentlichen Spieldownload. Bitte schickt persönliche Angaben nur per E-Mail.
 
+## Zu Besuch in der Gartenhütte
+
+[![Micky entdeckt die Gartenhütte am Ende des Heckengangs](bilder/gartenhuette-heckenweg.png)](GALERIE.md#gartenhütte)
+
+Was liegt hinter der Holztür? In der privaten Testfassung führt ein Weg vom Sommergarten auf die Terrasse. Im ersten Level „Erste Pfoten“ geht die Suche nach zehn nummerierten Goldsternen drinnen weiter. [Schau dich auf der Terrasse und in der Stube um.](GALERIE.md#gartenhütte)
+
 ## Gartenwege aus der Vogelperspektive
 
 [![Blühende Hecken, Steinwege und der Eingang zum Sommergarten in Erste Pfoten](bilder/rosengarten-01.png)](GALERIE.md#gartenwege)

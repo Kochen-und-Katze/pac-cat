@@ -2,6 +2,14 @@
 
 # Hinter den Kulissen von Pac Cat
 
+## 23. Dezember 2026 · Wo ist die Gartenhütte?
+
+Am Ende des Weges stand ein Schild. Dahinter war ein Zaun. Beim Probespielen mit Speedy fragten wir uns, wo denn das Haus geblieben war.
+
+Jetzt siehst du die Hütte schon vom Steinweg aus. In der Stube haben wir die Wasserwaage ausgepackt. Die gemalten Bücher standen schief, weil das Bild und die Kamera den Raum aus verschiedenen Winkeln zeigten. Heute hat jedes Buch seinen Platz auf einem eigenen Regalbrett im Raum.
+
+[Mit Micky zur Gartenhütte](GALERIE.md#gartenhütte)
+
 ## 23. Dezember 2026 · Ein Blick durch die Hecke
 
 Beim Drehen auf Katzenhöhe tauchte plötzlich ein heller Spalt im Garten auf. Die Baumgrafiken ragten beim Drehen in die Hecken. Am Seitenweg endete außerdem der sichtbare Boden zu früh. Jetzt stehen die Bäume weiter außen und der Weg zeigt schon die Hecken auf der anderen Seite. [Schau selbst in die Galerie.](GALERIE.md#gartenwege)

@@ -16,6 +16,12 @@ Die bisherige Spielerausgabe **Gartenwege 1.0.0.0** umfasst zwölf Level mit Ein
 
 Michael entscheidet persönlich über jede Anfrage. Hier gibt es keinen öffentlichen Spieldownload. Bitte schickt persönliche Angaben nur per E-Mail.
 
+## Gartenwege aus der Vogelperspektive
+
+[![Blühende Hecken, Steinwege und der Eingang zum Sommergarten in Erste Pfoten](bilder/rosengarten-01.png)](GALERIE.md#gartenwege)
+
+Wo geht es zum Sommergarten? In der neuen Draufsicht findest du das Schild rechts oben. Mit **C** kommst du vom Blick über die Hecken bis hinunter auf Katzenhöhe. [Drei Spielbilder](GALERIE.md#gartenwege) zeigen die private Testfassung. Auch in der [Zauberwelt](ENTWICKLUNG.md#zauberwelt) geht es weiter bis zum Sternentor in Level 12.
+
 ## Zauberwelt · Was flüstert das Eichhörnchen?
 
 [![Speedy steht in der Zauberstube vor einem leuchtenden Buch auf einem Lesepult.](bilder/zauber-stube.jpg)](GALERIE.md#zauberwelt)

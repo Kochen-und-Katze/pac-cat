@@ -1,17 +1,26 @@
 # Was bereits spielbar ist und woran wir arbeiten
 
-**Stand vom 21. Dezember 2026**
+**Stand vom 23. Dezember 2026**
 
 ## Zauberwelt
 
-Die private Testfassung hat zwölf Labyrinthe mit Zugang zum fortlaufenden Zauberwald. Die ersten vier Abenteuer bauen aufeinander auf.
+Die private Testfassung hat zwölf Labyrinthe mit Zugang zum fortlaufenden Zauberwald. Die zwölf Abenteuer bauen aufeinander auf.
 
 1. **Entdecke die Zauberwelt!** Suche zehn Zaubersterne. Vier findest du im Labyrinth, drei im Wald und drei in der Küche.
 2. **Zaubertränke brauen.** Bringe jede der fünf Zutaten zum farblich passenden Katzenkind. Sind alle Lieferungen angekommen, beginnt der Herstellungsfilm. Fertige Tränke bleiben im Spielstand, lose Zutaten nur für diesen Durchlauf.
 3. **Das Geheimnis der unsichtbaren Wege.** Mit **T** trinkst du eine Flasche. Die verzauberte Katze kann ohne Zeitdruck durch die violette Wand zum Stern. Danach bleibt der Rückweg offen. Fehlt dir ein Trank, kannst du hier einen brauen.
 4. **Das geheimnisvolle Zauberbuch.** Sammle fünf Stäbe im Labyrinth. Gehe im Nordwesten des Waldes in die Zauberstube. Am Pult öffnet **E** das Buch. Jedes weitere **E** entsiegelt für einen Stab eine Seite. Mit **←** und **→** blätterst du, mit **Esc** schließt du das Buch. Für den Abschluss brauchst du alle fünf Seiten und die regulären Levelziele.
 
-Die Stube bleibt ab Level 4 zugänglich. Bereits geöffnete Seiten kannst du später kostenlos wieder lesen. Die Geschichten geben Hinweise auf künftige Abenteuer. Die darin beschriebenen Kräfte sind noch nicht spielbar.
+5. **Was flüstert das Eichhörnchen?** Lerne die Tiersprache und hilf dem Eichhörnchen, seine fünf Vorratssäckchen wiederzufinden.
+6. **Die Magie der Zeit!** Die Eule kennt das Geheimnis der Sanduhr. Sammle fünf Zeitkristalle, während die Zeit langsamer läuft.
+7. **Die geheimnisvollen Zaubertore!** Achte auf die Zeichen an den Toren. Wo passen Herz, Mond und Blatt?
+8. **Die Magie des Lichts!** Folge dem Licht in die Kristallhöhle und suche die Pfotentruhe.
+9. **Die Melodie des Zauberwaldes!** Bring die Glocken am Musikbaum zum Klingen.
+10. **Die Magie der Jahreszeiten!** Suche die Samen und entdecke den Jahreszeitengarten.
+11. **Das Geheimnis des Sternenhimmels!** Schau durch das Fernrohr und erkunde den Sternenhimmel.
+12. **Das große Geheimnis des Sternentors!** Nutze deine Kräfte, um die Siegel zu lösen und das Sternentor zu öffnen.
+
+Die Stube bleibt ab Level 4 zugänglich. Bereits geöffnete Seiten kannst du später kostenlos wieder lesen. Die Buchseiten geben Hinweise auf die nächsten Aufgaben.
 
 **Unterwegs im Labyrinth** wechselt **C** die Kamera. Am türkisen Bogen führt **E** in den Fußtunnel. Die Reise durch das Zaubertor lässt sich separat im Menü ansehen.
 
@@ -35,9 +44,9 @@ Für den Modellbau wurden Speedy und Micky in allen drei Kameraansichten automat
 
 | Bereich | Gartenwege 1.0.0.0 nach Freigabe | Private Testfassung |
 | --- | --- | --- |
-| Gartenwege | Zwölf fertige Level mit Einleitungs- und Abschlussfilm | Zusätzlich Sommergarten-Zugänge in allen zwölf Leveln |
+| Gartenwege | Zwölf fertige Level mit Einleitungs- und Abschlussfilm | Alle zwölf Labyrinthe mit Sommergarten, neuer Draufsicht und Kamerawechsel in derselben Gartenszene |
 | Winterzauber | Nicht enthalten | Zwölf Level mit Eisbahn, Winteraufgaben und Filmen bis zum Heiligabend im Katzendorf |
-| Zauberwelt | Nicht enthalten | Zwölf Labyrinthe mit Zauberwald, erste vier Abenteuer mit Sternen, Tränken und Zauberbuch |
+| Zauberwelt | Nicht enthalten | Zwölf Abenteuer vom Zauberwald bis zum Sternentor |
 | Sonnenküste, Herbstlichter | Nicht enthalten | Je zwölf individuelle Labyrinthe und Fußtunnel; Geschichten und besondere Aufgaben noch in Arbeit |
 | Tierfunktionen | Die Gartenwege-Auftritte der fertigen Ausgabe | Gemeinsame Grundlage für Geister, Hund, Maus, Igel, Eichhörnchen und Krähe |
 | Darstellung | Drei Kameraperspektiven der veröffentlichten Ausgabe | Speedy und Micky als eigene 3D-Modelle, gemeinsame Testläufe, überarbeitete Schlittschuhe und kompakte Anzeigen in den Spielansichten |

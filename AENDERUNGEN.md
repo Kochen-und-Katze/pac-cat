@@ -1,3 +1,7 @@
+# 23. Dezember 2026 – Gartenwege und Sternentor
+
+Die [Galerie](GALERIE.md#gartenwege) zeigt zwei Labyrinthe von oben und einen Seitenweg aus Katzenhöhe. Der [Entwicklungsstand](ENTWICKLUNG.md#zauberwelt) beschreibt die Zauberwelt bis Level 12. Beide Vorschauen stammen aus der privaten Entwicklung. Die verfügbare Spielerausgabe bleibt Gartenwege 1.0.0.0.
+
 # 21. Dezember 2026 – Das geheimnisvolle Zauberbuch
 
 Vier [neue Spielbilder](GALERIE.md#zauberwelt) zeigen den Zauberwald, die Küche, die Stube und eine Buchseite. Im [Entwicklungsstand](ENTWICKLUNG.md#zauberwelt) stellen wir die ersten vier Abenteuer, den bewussten Einstieg in die Fußtunnel, die Zusatzleben und den Aufgabenwechsel auf der Eisbahn vor. Die Spielerausgabe und der persönliche Zugang bleiben unverändert.

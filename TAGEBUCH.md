@@ -2,6 +2,12 @@
 
 # Hinter den Kulissen von Pac Cat
 
+## 23. Dezember 2026 · Ein Blick durch die Hecke
+
+Beim Drehen auf Katzenhöhe tauchte plötzlich ein heller Spalt im Garten auf. Die Baumgrafiken ragten beim Drehen in die Hecken. Am Seitenweg endete außerdem der sichtbare Boden zu früh. Jetzt stehen die Bäume weiter außen und der Weg zeigt schon die Hecken auf der anderen Seite. [Schau selbst in die Galerie.](GALERIE.md#gartenwege)
+
+Vom ersten bis zum zwölften Gartenlevel kannst du dir dieselbe Szene aus drei Blickwinkeln ansehen. In der Zauberwelt führt der Weg inzwischen bis zum Sternentor.
+
 ## 21. Dezember 2026 · Wenn die Katze nur das Pult sieht
 
 In der Draufsicht war alles da. Der Teppich, die goldene Pfote und mittendrin das große Zauberbuch. Dann haben wir auf Katzenaugen umgeschaltet. Direkt vor dem Buch sah Speedy fast nur noch die violette Vorderseite des Pults.

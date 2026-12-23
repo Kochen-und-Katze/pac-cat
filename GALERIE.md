@@ -2,7 +2,29 @@
 
 # Mit Speedy und Micky unterwegs
 
-**Einblicke vom 21. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+**Einblicke vom 23. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+
+## Gartenwege
+
+Drei Aufnahmen aus der privaten Testfassung. Die bisherige Spielerausgabe bleibt unverändert.
+
+### Erste Pfoten
+
+[![Level 1 von oben mit Steinwegen, Rosenhecken und zwei seitlichen Ausgängen](bilder/rosengarten-01.png)](bilder/rosengarten-01.png)
+
+Der helle Ring zeigt dir die Katze. Findest du beide Pfeile am Rand?
+
+### Was liegt hinter der Hecke?
+
+[![Durchblick am Seitenweg zwischen den Hecken aus der Katzenaugenperspektive](bilder/rosengarten-seitenweg.png)](bilder/rosengarten-seitenweg.png)
+
+Der Weg führt auf der anderen Seite des Labyrinths weiter. Schon vor dem Durchgang kannst du die nächsten Hecken sehen.
+
+### Level 12
+
+[![Gartenwege Level 12 mit langen Heckengängen und Sammelobjekten](bilder/rosengarten-12.png)](bilder/rosengarten-12.png)
+
+Welche Abzweigung würdest du zuerst nehmen? Mit **C** kannst du dir jederzeit wieder den ganzen Garten von oben anschauen.
 
 ## Zauberwelt
 

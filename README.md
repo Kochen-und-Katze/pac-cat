@@ -16,6 +16,14 @@ Die bisherige Spielerausgabe **Gartenwege 1.0.0.0** umfasst zwölf Level mit Ein
 
 Michael entscheidet persönlich über jede Anfrage. Hier gibt es keinen öffentlichen Spieldownload. Bitte schickt persönliche Angaben nur per E-Mail.
 
+## Aus zwei werden sechs!
+
+Sechs Rosen im Labyrinth, sechs im Sommergarten. Was passiert, wenn Speedy alle zwölf zu Micky bringt? In der [Galerie der Katzenfamilie](GALERIE.md#katzenfamilie) kannst du schon einen Blick ins Nest werfen.
+
+[![Speedy und Micky mit ihren vier Jungen in der Gartenhütte](bilder/familie-nest.png)](GALERIE.md#katzenfamilie)
+
+Die Bilder stammen aus der privaten Testfassung. [So kannst du nach dem Spiel fragen.](SPIELZUGANG.md)
+
 ## Zu Besuch in der Gartenhütte
 
 [![Micky entdeckt die Gartenhütte am Ende des Heckengangs](bilder/gartenhuette-heckenweg.png)](GALERIE.md#gartenhütte)

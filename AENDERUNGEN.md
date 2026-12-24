@@ -1,3 +1,7 @@
+# 24. Dezember 2026 – Aus zwei werden sechs!
+
+Die private Testfassung ergänzt Vogelfutter und Rosen in Gartenwege 6 und 7, den wiederholbaren Familienfilm und das überarbeitete Fell. [Drei neue Spielbilder](GALERIE.md#katzenfamilie) zeigen die Familie. Die Spielerausgabe bleibt unverändert.
+
 # 23. Dezember 2026 – Die Gartenhütte
 
 Die [neue Galerie](GALERIE.md#gartenhütte) zeigt vier Aufnahmen aus der privaten Testfassung. Hinzugekommen sind die Gartenhütte mit Terrasse und Spielplatz, die Goldsternsuche in „Erste Pfoten“ und die Abkürzungen aus dem Labyrinth. Die verfügbare Spielerausgabe bleibt Gartenwege 1.0.0.0.

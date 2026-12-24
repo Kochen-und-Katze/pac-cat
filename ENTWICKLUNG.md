@@ -1,6 +1,12 @@
 # Was bereits spielbar ist und woran wir arbeiten
 
-**Stand vom 23. Dezember 2026**
+**Stand vom 24. Dezember 2026**
+
+## Die Katzenfamilie in Gartenwege
+
+In der privaten Testfassung sammelt Speedy in Level 6 Vogelfutter. In Level 7 führt die Suche nach zwölf Rosen zurück in die Stube. Die Familiengeschichte lässt sich im Gartenmenü erneut ansehen, ohne den Spielstand zu verändern.
+
+In allen zwölf Gartenleveln haben Speedy und Micky in den 3D-Ansichten feineres Fell. Ab Level 8 sind auch die entlaufenen Jungen im Labyrinth als räumliche Figuren zu sehen. Die Symbole in der Draufsicht bleiben erhalten. [Zur Bildergalerie](GALERIE.md#katzenfamilie)
 
 ## Gartenhütte
 

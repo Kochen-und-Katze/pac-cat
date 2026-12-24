@@ -2,7 +2,23 @@
 
 # Mit Speedy und Micky unterwegs
 
-**Einblicke vom 23. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+**Einblicke vom 24. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+
+## Katzenfamilie
+
+**Gartenwege, Level 7 · Aus zwei werden sechs!** Wer die Überraschung selbst erleben möchte, kann gleich zur [Gartenhütte](#gartenhütte) weiterspringen.
+
+[![Vier Katzenkinder kuscheln sich vor Speedy und Micky ins Nest.](bilder/familie-nest.png)](bilder/familie-nest.png)
+
+**Vier kleine Samtpfoten.** Wer hat die grünen Augen von Speedy geerbt? Und wer trägt Mickys dreifarbiges Fell?
+
+[![Speedy und Micky sitzen unter dem gestreiften Dach der Schaukel.](bilder/familie-eltern.png)](bilder/familie-eltern.png)
+
+**Ein ruhiger Moment zu zweit.** Von der Schaukel aus haben die beiden den Spielplatz im Blick.
+
+[![Die Katzenkinder spielen an der blauen Rutsche und am Klettergerüst.](bilder/familie-spielplatz.png)](bilder/familie-spielplatz.png)
+
+**Auf die Rutsche, fertig, los!** Wie viele Kätzchen kannst du auf dem Spielplatz entdecken?
 
 ## Gartenhütte
 

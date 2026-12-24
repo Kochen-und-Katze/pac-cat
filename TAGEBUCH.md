@@ -2,6 +2,12 @@
 
 # Hinter den Kulissen von Pac Cat
 
+## 24. Dezember 2026 · Noch einmal ins Nest
+
+Nach der ersten Rosensuche war die Familiengeschichte vorbei. Wer später jemandem die vier Jungen zeigen wollte, konnte sie im Menü nicht wiederfinden. Jetzt hat der Film einen eigenen Platz im Gartenmenü der Testfassung. Auch nach einer neuen Rosensuche läuft er wieder.
+
+Beim Rundgang durch die zwölf Gartenlevel fiel uns noch etwas auf. Auf dem Spielplatz hatten die kleinen Ausreißer schon flauschige Wangen. Im Labyrinth sah man sie noch als flache Bilder. Jetzt kannst du sie auch dort in 3D entdecken. [Drei Bilder aus der Familiengeschichte](GALERIE.md#katzenfamilie)
+
 ## 23. Dezember 2026 · Wo ist die Gartenhütte?
 
 Am Ende des Weges stand ein Schild. Dahinter war ein Zaun. Beim Probespielen mit Speedy fragten wir uns, wo denn das Haus geblieben war.

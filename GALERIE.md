@@ -2,7 +2,45 @@
 
 # Mit Speedy und Micky unterwegs
 
-**Einblicke vom 24. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+**Einblicke vom 26. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+
+## Vom Rosenbeet zur Rennstrecke
+
+### Vom ersten Topf bis zur Blüte
+
+[![Speedy läuft zwischen blühenden Rosenstöcken zum Gartenbogen.](bilder/rosenweg.png)](bilder/rosenweg.png)
+
+Im Schuppen stehen die Töpfe bereit. Draußen warten zwölf Beete. Welche Farbe wird die erste Rose haben?
+
+### Zwölf Beete von oben
+
+[![Zwölf Rosenbeete und die Wege dazwischen aus der Vogelperspektive.](bilder/rosenbeete.png)](bilder/rosenbeete.png)
+
+Vom Schuppen aus führen schmale Wege zu jedem Rosenstock. Die Regentonne steht direkt neben der Tür.
+
+### Auf die Pfoten, fertig, los!
+
+[![Ein Katzenkind fährt mit einem roten Rasenmäher auf eine goldene Pfote zu.](bilder/kittyrennen.png)](bilder/kittyrennen.png)
+
+Drei Runden lang sausen die vier Geschwister über die Wiese. Wer geschickt die Spur wechselt, erwischt die goldenen Pfoten und mäht frische Grasstreifen.
+
+### Vier kleine Sieger
+
+[![Vier Katzenkinder mit ihren Rasenmähern bei der Siegerehrung.](bilder/kittypokale.png)](bilder/kittypokale.png)
+
+Sonnchen, Wölkchen, Fleckchen und Tigerchen sind im Ziel. Einen Pokal gibt es für jedes Katzenkind.
+
+### Was wächst denn hier?
+
+[![Eine türkise Gießkanne mit Pfotenabdruck neben dem Katzengras im Gewächshaus.](bilder/katzengras.png)](bilder/katzengras.png)
+
+In Level 9 zieht ihr vier Schalen Katzengras am Pflanztisch heran. In Level 10 bringt ihr die Ernte zu den vier Pfoten auf dem Spielplatz.
+
+### Wer sieht wem ähnlich?
+
+[![Speedy und Micky sitzen mit den vier Katzenkindern auf einem rosa Kissen.](bilder/katzennest.png)](bilder/katzennest.png)
+
+Schaut euch die Ohren, die weißen Pfötchen und die Streifen im Fell an. Erkennt ihr die vier Rennfahrer wieder?
 
 ## Katzenfamilie
 

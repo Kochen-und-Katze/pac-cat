@@ -2,6 +2,12 @@
 
 # Hinter den Kulissen von Pac Cat
 
+## 26. Dezember 2026 · Wohin läuft das Katzenkind?
+
+Am Fuß der Rutsche wurde das Katzenkind immer kleiner und verschwand. Jetzt setzt es unten die Pfoten auf den Boden und läuft weiter. Speedy und Micky können ihm über den Spielplatz folgen.
+
+Die vier Geschwister haben inzwischen auch ihre eigenen Rasenmäher. Beim Rennen lohnt sich ein kleiner Umweg über ungemähtes Gras. Und nach drei Runden stehen alle vier auf dem Siegerpodest. [Sechs neue Spielbilder](GALERIE.md#vom-rosenbeet-zur-rennstrecke) zeigen, was sich im Garten getan hat.
+
 ## 24. Dezember 2026 · Noch einmal ins Nest
 
 Nach der ersten Rosensuche war die Familiengeschichte vorbei. Wer später jemandem die vier Jungen zeigen wollte, konnte sie im Menü nicht wiederfinden. Jetzt hat der Film einen eigenen Platz im Gartenmenü der Testfassung. Auch nach einer neuen Rosensuche läuft er wieder.

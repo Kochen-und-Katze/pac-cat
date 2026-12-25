@@ -1,6 +1,19 @@
 # Was bereits spielbar ist und woran wir arbeiten
 
-**Stand vom 24. Dezember 2026**
+**Stand vom 26. Dezember 2026**
+
+## Vom Rosenbeet zum Spielplatz
+
+In der privaten Testfassung wächst der Garten über mehrere Level. Die bisherige Spielerausgabe bleibt unverändert.
+
+| Gartenwege | Was gibt es zu tun? |
+| --- | --- |
+| 2 bis 5 | Im Schuppen Pflanzen vorziehen, zwölf Beete vorbereiten, Rosen einsetzen, gießen und den Garten pflegen. |
+| 8 | Mit **B** das Kitty-Rasenmäherrennen öffnen, mit **1 bis 4** ein Katzenkind wählen und drei Runden fahren. Auch der vierte Platz zählt. |
+| 9 | Rechts neben dem Spielplatz ins Gewächshaus gehen und mit **E** am Tisch vier Schalen Katzengras in fünf Schritten anziehen. |
+| 10 | Katzengras ernten und auf die vier Pfotenmarkierungen am Spielplatz verteilen. |
+
+Speedy und Micky können in beiden Größen über den Spielplatz laufen. Die Katzenkinder laufen nach der Landung auf der Rutsche weiter. Ihre Fellzeichnungen sind auch bei der Suche im Labyrinth besser zu erkennen.
 
 ## Die Katzenfamilie in Gartenwege
 

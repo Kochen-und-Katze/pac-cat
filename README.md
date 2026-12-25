@@ -16,9 +16,17 @@ Die bisherige Spielerausgabe **Gartenwege 1.0.0.0** umfasst zwölf Level mit Ein
 
 Michael entscheidet persönlich über jede Anfrage. Hier gibt es keinen öffentlichen Spieldownload. Bitte schickt persönliche Angaben nur per E-Mail.
 
+## Wer mäht die schnellste Runde?
+
+Vier Katzenkinder stehen mit ihren bunten Rasenmähern am Start. Geradeaus zur nächsten goldenen Pfote oder doch noch einmal über das hohe Gras? Beides bringt Punkte beim **Kitty-Rasenmäherrennen** in Level 8.
+
+[![Ein Katzenkind fährt im roten Rasenmäher über die Gartenstrecke.](bilder/kittyrennen.png)](GALERIE.md#vom-rosenbeet-zur-rennstrecke)
+
+[Sechs neue Spielbilder](GALERIE.md#vom-rosenbeet-zur-rennstrecke) aus der privaten Testfassung zeigen auch den Rosengarten, das Gewächshaus und die vier Geschwister bei Speedy und Micky.
+
 ## Aus zwei werden sechs!
 
-Sechs Rosen im Labyrinth, sechs im Sommergarten. Was passiert, wenn Speedy alle zwölf zu Micky bringt? In der [Galerie der Katzenfamilie](GALERIE.md#katzenfamilie) kannst du schon einen Blick ins Nest werfen.
+In Level 7 blühen zwölf Rosen für Micky. Was passiert, wenn Speedy alle zwölf zu Micky bringt? In der [Galerie der Katzenfamilie](GALERIE.md#katzenfamilie) kannst du schon einen Blick ins Nest werfen.
 
 [![Speedy und Micky mit ihren vier Jungen in der Gartenhütte](bilder/familie-nest.png)](GALERIE.md#katzenfamilie)
 

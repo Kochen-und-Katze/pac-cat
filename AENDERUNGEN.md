@@ -1,3 +1,7 @@
+# 26. Dezember 2026 – Rosen, Rasenmäher und Katzengras
+
+Die private Testfassung ergänzt den Rosengarten in Level 2 bis 5, das Rennen in Level 8 und das Katzengras in Level 9 und 10. Der Spielplatz ist begehbar. Die Katzenkinder haben feinere Fellzeichnungen und laufen nach dem Rutschen weiter. [Sechs neue Spielbilder](GALERIE.md#vom-rosenbeet-zur-rennstrecke) sind in der Galerie zu sehen.
+
 # 24. Dezember 2026 – Aus zwei werden sechs!
 
 Die private Testfassung ergänzt Vogelfutter und Rosen in Gartenwege 6 und 7, den wiederholbaren Familienfilm und das überarbeitete Fell. [Drei neue Spielbilder](GALERIE.md#katzenfamilie) zeigen die Familie. Die Spielerausgabe bleibt unverändert.

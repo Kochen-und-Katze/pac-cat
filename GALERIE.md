@@ -4,6 +4,22 @@
 
 **Einblicke vom 26. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
 
+## Wintersportverleih
+
+Diese Spielbilder stammen aus der privaten Testfassung von Winterzauber. Der Entwicklungsstand ist noch nicht persönlich abgenommen.
+
+[![Die verschneite Hütte mit Stern, Laternen und grüner Tür zwischen den Päckchen 7 und 8](bilder/sportverleih.png)](bilder/sportverleih.png)
+
+Zwischen den Päckchen 7 und 8 führt die grüne Tür von der Eisbahn direkt in die Hütte.
+
+[![Speedy vor den drei beschrifteten Regalen mit Schlittschuhen, Skiern und Schlitten](bilder/ausleihe.png)](bilder/ausleihe.png)
+
+Links stehen die Schlittschuhe, in der Mitte die Ski und rechts die Schlitten. Am Regal wählt ihr mit **E** die Ausrüstung für die ganze Familie. Am selben Regal gebt ihr sie wieder zurück.
+
+[![Ein orange getigertes Katzenkind gleitet auf Skiern über die Eisbahn](bilder/skikind.png)](bilder/skikind.png)
+
+Draußen drehen die vier Geschwister ihre Übungsrunde.
+
 ## Vom Rosenbeet zur Rennstrecke
 
 ### Vom ersten Topf bis zur Blüte

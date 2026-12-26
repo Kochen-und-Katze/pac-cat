@@ -1,3 +1,7 @@
+# 26. Dezember 2026 – Eine Hütte an der Eisbahn
+
+Der [Sportverleih](GALERIE.md#wintersportverleih) ergänzt die private Testfassung um eine begehbare Hütte, drei Ausgabestellen und eine Übungsrunde der vier Katzenkinder. Noch nicht persönlich abgenommen. Keine neue Spielerausgabe.
+
 # 26. Dezember 2026 – Rosen, Rasenmäher und Katzengras
 
 Die private Testfassung ergänzt den Rosengarten in Level 2 bis 5, das Rennen in Level 8 und das Katzengras in Level 9 und 10. Der Spielplatz ist begehbar. Die Katzenkinder haben feinere Fellzeichnungen und laufen nach dem Rutschen weiter. [Sechs neue Spielbilder](GALERIE.md#vom-rosenbeet-zur-rennstrecke) sind in der Galerie zu sehen.

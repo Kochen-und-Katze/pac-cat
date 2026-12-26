@@ -2,6 +2,12 @@
 
 **Stand vom 26. Dezember 2026**
 
+## Winterzauber · Der Sportverleih
+
+In der privaten Testfassung ist die Hütte in allen zwölf Winterleveln erreichbar. Die Familie kann auf der Eisbahn Schlittschuhe, Ski oder Schlitten ausprobieren. Im Labyrinth behaltet ihr die bisherige Ausrüstung. [Drei Spielbilder zeigen den Verleih](GALERIE.md#wintersportverleih).
+
+Die persönliche Abnahme steht aus. Die veröffentlichte Spielerausgabe bleibt unverändert.
+
 ## Vom Rosenbeet zum Spielplatz
 
 In der privaten Testfassung wächst der Garten über mehrere Level. Die bisherige Spielerausgabe bleibt unverändert.

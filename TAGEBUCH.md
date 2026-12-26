@@ -2,6 +2,12 @@
 
 # Hinter den Kulissen von Pac Cat
 
+## 26. Dezember 2026 · Was nehmen wir mit aufs Eis?
+
+Kaum war die Hütte eingerichtet, kam Speedy beim Rückwärtslaufen gleich wieder durch die Tür. Nach der Korrektur lässt sich der Verleih auch rückwärts verlassen. Draußen auf dem Eis gab es die nächste Überraschung. Ein Katzenkind fuhr so nah an der Kamera vorbei, dass sein Fell den Blick versperrte. Jetzt bleibt die Sicht frei.
+
+[Ein Blick in die Hütte und auf die Übungsrunde](GALERIE.md#wintersportverleih) aus dem noch nicht persönlich abgenommenen Entwicklungsstand.
+
 ## 26. Dezember 2026 · Wohin läuft das Katzenkind?
 
 Am Fuß der Rutsche wurde das Katzenkind immer kleiner und verschwand. Jetzt setzt es unten die Pfoten auf den Boden und läuft weiter. Speedy und Micky können ihm über den Spielplatz folgen.

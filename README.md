@@ -16,6 +16,14 @@ Die bisherige Spielerausgabe **Gartenwege 1.0.0.0** umfasst zwölf Level mit Ein
 
 Michael entscheidet persönlich über jede Anfrage. Hier gibt es keinen öffentlichen Spieldownload. Bitte schickt persönliche Angaben nur per E-Mail.
 
+## Mit vier kleinen Pfotenpaaren aufs Eis
+
+In der privaten Testfassung hat der Sportverleih seine grüne Tür geöffnet. Welche Ausrüstung nimmt die Familie zuerst mit?
+
+[![Ein Katzenkind auf türkisfarbenen Skiern vor der verschneiten Holzhütte](bilder/skikind.png)](GALERIE.md#wintersportverleih)
+
+[Zum Rundgang durch den Verleih](GALERIE.md#wintersportverleih) · Noch nicht persönlich abgenommen. Die Spielerausgabe bleibt unverändert.
+
 ## Wer mäht die schnellste Runde?
 
 Vier Katzenkinder stehen mit ihren bunten Rasenmähern am Start. Geradeaus zur nächsten goldenen Pfote oder doch noch einmal über das hohe Gras? Beides bringt Punkte beim **Kitty-Rasenmäherrennen** in Level 8.

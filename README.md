@@ -8,6 +8,14 @@ Hinter der Hecke wartet ein Futternapf. Zwei Abzweigungen weiter liegt ein golde
 
 **Pac Cat** ist ein Labyrinthspiel für Windows, besonders für Kinder von sechs bis acht Jahren und ihre Familien.
 
+## Vier kleine Baumeister an der Sonnenküste
+
+Sonnchen, Tigerchen, Fleckchen und Wölkchen haben jede Menge Sand, aber noch keine Schaufeln. Was die vier mit einem Eimer Wasser und etwas Hilfe zusammen schaffen, seht ihr [in der Galerie](GALERIE.md#sandburgen).
+
+[![Speedy vor dem Strandspielzeugladen](bilder/Sand-Laden.png)](GALERIE.md#sandburgen)
+
+*Vorschau aus der Entwicklung. Die persönliche Abnahme steht noch aus. Die veröffentlichte Spielerausgabe bleibt unverändert.*
+
 ## Gartenwege spielen
 
 Die bisherige Spielerausgabe **Gartenwege 1.0.0.0** umfasst zwölf Level mit Einleitungsfilmen und Abschlussfilm. Sammle Futter, finde die Katzenkinder und setze dein Abenteuer später mit deinem eigenen Spielstand fort.

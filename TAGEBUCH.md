@@ -2,6 +2,10 @@
 
 # Hinter den Kulissen von Pac Cat
 
+## 29. Dezember 2026 · Warum hat der Laden zwei Dächer?
+
+Aus Speedys Perspektive sah alles gut aus. Von oben war die Katze im Laden plötzlich verschwunden. Beim Bauen war das Dach doppelt eingebaut worden. Jetzt gibt die Vogelperspektive den Blick auf die Regale frei. [Hier geht es zur Baustelle](GALERIE.md#sandburgen).
+
 ## 26. Dezember 2026 · Was nehmen wir mit aufs Eis?
 
 Kaum war die Hütte eingerichtet, kam Speedy beim Rückwärtslaufen gleich wieder durch die Tür. Nach der Korrektur lässt sich der Verleih auch rückwärts verlassen. Draußen auf dem Eis gab es die nächste Überraschung. Ein Katzenkind fuhr so nah an der Kamera vorbei, dass sein Fell den Blick versperrte. Jetzt bleibt die Sicht frei.

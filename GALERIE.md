@@ -2,7 +2,21 @@
 
 # Mit Speedy und Micky unterwegs
 
-**Einblicke vom 26. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+**Einblicke vom 29. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
+
+## Sandburgen
+
+Vor der blau-weißen Markise warten schon vier Kittys. Im Laden darf sich die Familie ein Set aussuchen. Am Ufer holt ihr Wasser, dann zeigen die Kleinen, wie aus feuchtem Sand Türme werden. Am Ende verbindet ein Tor die vier Burgen.
+
+| Im Spielzeugladen | Tigerchen baut |
+| --- | --- |
+| [![Spielzeug im Regal](bilder/Sand-Regal.png)](bilder/Sand-Regal.png) | [![Tigerchen dreht die Form um](bilder/Sand-Bau.png)](bilder/Sand-Bau.png) |
+
+[![Die ganze Familie am Tor](bilder/Sand-Festung.png)](bilder/Sand-Festung.png)
+
+[Zum Laden](bilder/Sand-Laden.png) · [Die Festung von oben](bilder/Sand-Uebersicht.png)
+
+Spielbilder aus der privaten Testfassung. Die persönliche Abnahme steht noch aus.
 
 ## Wintersportverleih
 

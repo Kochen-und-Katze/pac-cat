@@ -1,6 +1,12 @@
 # Was bereits spielbar ist und woran wir arbeiten
 
-**Stand vom 26. Dezember 2026**
+**Stand vom 29. Dezember 2026**
+
+## Sonnenküste · Vom Seehundbecken zu den Sandburgen
+
+Nach dem Angeln und Füttern in Level 2 bauen die vier Kittys in Level 3 ihre erste gemeinsame Festung. Die Bauplätze bleiben auch in späteren Küstenleveln zum freien Spielen offen. [Spielbilder ansehen](GALERIE.md#sandburgen).
+
+Die Testfassung enthält außerdem überarbeitete Katzenmodelle und Bewegungen, Anpassungen an Durchgängen und der Kamera an der Küste. Die persönliche Abnahme steht noch aus. Die Spielerausgabe bleibt unverändert.
 
 ## Winterzauber · Der Sportverleih
 

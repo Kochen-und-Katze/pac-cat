@@ -2,6 +2,10 @@
 
 # Hinter den Kulissen von Pac Cat
 
+## 29. Dezember 2026 · Eis für vier
+
+Der Verkäufer hat Zeit. Selbst wenn die Eltern im letzten Augenblick ankommen, wartet er, bis auch das vierte Kitty sein Eis hat. Beim ersten Kameratest versperrte uns ausgerechnet das Dach des Spielzeugladens den Blick auf die Theke. [So sieht die Szene jetzt aus.](GALERIE.md#eiswagen)
+
 ## 29. Dezember 2026 · Warum hat der Laden zwei Dächer?
 
 Aus Speedys Perspektive sah alles gut aus. Von oben war die Katze im Laden plötzlich verschwunden. Beim Bauen war das Dach doppelt eingebaut worden. Jetzt gibt die Vogelperspektive den Blick auf die Regale frei. [Hier geht es zur Baustelle](GALERIE.md#sandburgen).

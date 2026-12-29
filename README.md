@@ -8,6 +8,14 @@ Hinter der Hecke wartet ein Futternapf. Zwei Abzweigungen weiter liegt ein golde
 
 **Pac Cat** ist ein Labyrinthspiel für Windows, besonders für Kinder von sechs bis acht Jahren und ihre Familien.
 
+## Hört ihr die Eisglocke?
+
+Auf dem Weg durch das Labyrinth klingelt es. Am Strand wartet der rosa Eiswagen. Wer zuerst eine Kugel bekommt, seht ihr [in der Galerie](GALERIE.md#eiswagen).
+
+[![Familieneis am Strand](bilder/Eiswagen-Familie.png)](GALERIE.md#eiswagen)
+
+*Vorschau der Testfassung ab Sonnenküste 4. Die persönliche Abnahme steht noch aus.*
+
 ## Vier kleine Baumeister an der Sonnenküste
 
 Sonnchen, Tigerchen, Fleckchen und Wölkchen haben jede Menge Sand, aber noch keine Schaufeln. Was die vier mit einem Eimer Wasser und etwas Hilfe zusammen schaffen, seht ihr [in der Galerie](GALERIE.md#sandburgen).

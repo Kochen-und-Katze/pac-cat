@@ -4,6 +4,16 @@
 
 **Einblicke vom 29. Dezember 2026.** Klick auf ein Bild für die große Ansicht. [Was enthält die Spielerausgabe?](ENTWICKLUNG.md)
 
+## Eiswagen
+
+Die vier Kittys kommen angelaufen, stellen sich an und wählen ihr Lieblingseis. Erdbeere, Vanille, Blaubeere oder Schokolade? Wer die Glocke verpasst, kann beim nächsten Besuch mitmachen.
+
+[![An der Theke](bilder/Eiswagen-Verkauf.png)](bilder/Eiswagen-Verkauf.png)
+
+| Anstellen | Die ganze Familie |
+| --- | --- |
+| ![Die Kittys warten](bilder/Eiswagen-Anstellen.png) | ![Eis für alle](bilder/Eiswagen-Familie.png) |
+
 ## Sandburgen
 
 Vor der blau-weißen Markise warten schon vier Kittys. Im Laden darf sich die Familie ein Set aussuchen. Am Ufer holt ihr Wasser, dann zeigen die Kleinen, wie aus feuchtem Sand Türme werden. Am Ende verbindet ein Tor die vier Burgen.

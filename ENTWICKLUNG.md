@@ -2,6 +2,10 @@
 
 **Stand vom 29. Dezember 2026**
 
+## Sonnenküste · Eiswagen ab Level 4
+
+Drei Halteplätze, eine Glocke und ein freiwilliger Familienausflug. Die Aufgaben und Punkte bleiben gleich. Auf der Sandbaustelle bleiben die Förmchen vor der Schnauze. Die persönliche Abnahme der Testfassung steht noch aus. Die veröffentlichte Spielerausgabe bleibt unverändert.
+
 ## Sonnenküste · Vom Seehundbecken zu den Sandburgen
 
 Nach dem Angeln und Füttern in Level 2 bauen die vier Kittys in Level 3 ihre erste gemeinsame Festung. Die Bauplätze bleiben auch in späteren Küstenleveln zum freien Spielen offen. [Spielbilder ansehen](GALERIE.md#sandburgen).
